@@ -154,10 +154,19 @@ _BLOCKED_UA = [x.strip().lower() for x in os.environ.get("BLOCKED_UA_SUBSTRINGS"
 
 @app.before_request
 def _block_abusive_clients():
+    ip = request.remote_addr or ""
+    ua_raw = request.headers.get("User-Agent") or ""
+    ua = ua_raw.lower()
+    if request.path == "/":
+        # Temporary diagnostics: shows who is hitting the home page in Deploy Logs.
+        print(
+            f"CLIENT ip={ip} xff={(request.headers.get('X-Forwarded-For') or '')[:120]!r} "
+            f"xreal={request.headers.get('X-Real-Ip')!r} ua={ua_raw[:200]!r} "
+            f"referer={(request.headers.get('Referer') or '')[:80]!r}",
+            flush=True,
+        )
     if not (_BLOCKED_IP_PREFIXES or _BLOCKED_UA):
         return None
-    ip = request.remote_addr or ""
-    ua = (request.headers.get("User-Agent") or "").lower()
     if any(ip.startswith(p) for p in _BLOCKED_IP_PREFIXES) or any(u in ua for u in _BLOCKED_UA):
         return Response("Forbidden", status=403, mimetype="text/plain")  # tiny response
     return None
