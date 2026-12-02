@@ -122,7 +122,27 @@ app.secret_key = os.environ.get("FLASK_SECRET_KEY", "dev-secret-change-in-produc
 # Behind Railway's proxy every request appears to come from an internal
 # 100.64.x.x address. ProxyFix makes request.remote_addr the real client IP
 # (from X-Forwarded-For) so the rate limiter below limits per visitor.
-app.wsgi_app = ProxyFix(app.wsgi_app, x_for=1, x_proto=1, x_host=1)
+app.wsgi_app = ProxyFix(app.wsgi_app, x_for=0, x_proto=1, x_host=1)
+
+
+class _ClientIPFromEdge:
+    """Railway's edge appends ITS OWN address as the last X-Forwarded-For
+    entry ("client, edge"). Using the last entry (ProxyFix x_for=1) therefore
+    gives the shared edge node, not the visitor. Take the entry just before
+    the edge instead (works whether or not a client forged earlier entries)."""
+    def __init__(self, wsgi):
+        self.wsgi = wsgi
+
+    def __call__(self, environ, start_response):
+        parts = [x.strip() for x in environ.get("HTTP_X_FORWARDED_FOR", "").split(",") if x.strip()]
+        if len(parts) >= 2:
+            environ["REMOTE_ADDR"] = parts[-2]
+        elif len(parts) == 1:
+            environ["REMOTE_ADDR"] = parts[0]
+        return self.wsgi(environ, start_response)
+
+
+app.wsgi_app = _ClientIPFromEdge(app.wsgi_app)
 
 # gzip responses: the home page is ~1.4 MB of HTML that compresses ~8x.
 if COMPRESS_AVAILABLE:
@@ -149,6 +169,7 @@ else:
 #   BLOCKED_IP_PREFIXES="152.233.30.,152.233.68."   (comma-separated, prefix match)
 #   BLOCKED_UA_SUBSTRINGS="somebot,python-requests"  (case-insensitive)
 _BLOCKED_IP_PREFIXES = [x.strip() for x in os.environ.get("BLOCKED_IP_PREFIXES", "").split(",") if x.strip()]
+_FILTER_GATE = os.environ.get("FILTER_GATE", "1") != "0"
 _BLOCKED_UA = [x.strip().lower() for x in os.environ.get("BLOCKED_UA_SUBSTRINGS", "").split(",") if x.strip()]
 
 
@@ -165,6 +186,19 @@ def _block_abusive_clients():
             f"referer={(request.headers.get('Referer') or '')[:80]!r}",
             flush=True,
         )
+    # Filter gate: the scraper walks thousands of filter URLs (/?forests=...)
+    # from a different IP each time, sending no Referer and no cookies. People
+    # clicking around the site always send a Referer; returning visitors have the
+    # cookie set below. Set FILTER_GATE=0 in Railway Variables to turn this off.
+    if (_FILTER_GATE and request.method == "GET" and request.path == "/"
+            and request.query_string
+            and not request.headers.get("Referer")
+            and not request.cookies.get("lfdc_ok")):
+        return Response(
+            '<!doctype html><meta charset="utf-8"><title>LFDC NEPA Tracker</title>'
+            '<p style="font-family:sans-serif;margin:2em">Please open the '
+            '<a href="/">main tracker page</a> first, then use the filters.</p>',
+            status=403, mimetype="text/html")
     if not (_BLOCKED_IP_PREFIXES or _BLOCKED_UA):
         return None
     if any(ip.startswith(p) for p in _BLOCKED_IP_PREFIXES) or any(u in ua for u in _BLOCKED_UA):
@@ -1767,6 +1801,7 @@ def index():
         wildfire_url="https://www.forestclimatealliance.org/s/Final-Wildfire-in-the-Age-of-Climate-Change-compressed.pdf",
     )
     resp = Response(rendered, mimetype="text/html")
+    resp.set_cookie("lfdc_ok", "1", max_age=60*60*24*365, samesite="Lax")
     resp.set_cookie("show_inactive", "1" if show_inactive else "0", max_age=60*60*24*365, samesite="Lax")
     return resp
 
