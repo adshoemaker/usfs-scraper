@@ -30266,13 +30266,13 @@
   {
     "date": "2026-12-02",
     "total": 585,
-    "taking_comments": 5,
+    "taking_comments": 4,
     "by_analysis_type": {
-      "Environmental Assessment": 181,
-      "Decision Memo": 211,
+      "Environmental Assessment": 111,
+      "Unknown": 220,
       "Categorical Exclusion": 160,
-      "Environmental Impact Statement": 31,
-      "Unknown": 2
+      "Decision Memo": 74,
+      "Environmental Impact Statement": 20
     },
     "by_forest": {
       "mbs": {
@@ -30281,8 +30281,9 @@
         "taking_comments": 0,
         "by_analysis_type": {
           "Environmental Assessment": 3,
-          "Decision Memo": 15,
-          "Categorical Exclusion": 2
+          "Unknown": 14,
+          "Categorical Exclusion": 2,
+          "Decision Memo": 1
         }
       },
       "olympic": {
@@ -30291,7 +30292,8 @@
         "taking_comments": 0,
         "by_analysis_type": {
           "Environmental Assessment": 1,
-          "Decision Memo": 2,
+          "Decision Memo": 1,
+          "Unknown": 1,
           "Categorical Exclusion": 1
         }
       },
@@ -30300,8 +30302,9 @@
         "total": 25,
         "taking_comments": 1,
         "by_analysis_type": {
-          "Decision Memo": 11,
-          "Environmental Assessment": 10,
+          "Decision Memo": 5,
+          "Environmental Assessment": 9,
+          "Unknown": 7,
           "Categorical Exclusion": 3,
           "Environmental Impact Statement": 1
         }
@@ -30311,7 +30314,7 @@
         "total": 8,
         "taking_comments": 0,
         "by_analysis_type": {
-          "Decision Memo": 1,
+          "Unknown": 1,
           "Environmental Assessment": 2,
           "Categorical Exclusion": 4,
           "Environmental Impact Statement": 1
@@ -30322,9 +30325,8 @@
         "total": 10,
         "taking_comments": 0,
         "by_analysis_type": {
-          "Unknown": 1,
+          "Unknown": 2,
           "Environmental Assessment": 6,
-          "Decision Memo": 1,
           "Categorical Exclusion": 2
         }
       },
@@ -30333,9 +30335,8 @@
         "total": 19,
         "taking_comments": 0,
         "by_analysis_type": {
-          "Environmental Assessment": 11,
-          "Decision Memo": 5,
-          "Environmental Impact Statement": 3
+          "Environmental Assessment": 6,
+          "Unknown": 13
         }
       },
       "multi": {
@@ -30352,10 +30353,11 @@
         "total": 38,
         "taking_comments": 0,
         "by_analysis_type": {
-          "Decision Memo": 15,
-          "Environmental Assessment": 11,
+          "Unknown": 20,
+          "Environmental Assessment": 2,
           "Categorical Exclusion": 11,
-          "Environmental Impact Statement": 1
+          "Environmental Impact Statement": 1,
+          "Decision Memo": 4
         }
       },
       "caribou-targhee": {
@@ -30365,8 +30367,8 @@
         "by_analysis_type": {
           "Environmental Assessment": 5,
           "Categorical Exclusion": 5,
-          "Decision Memo": 2,
-          "Environmental Impact Statement": 2
+          "Unknown": 3,
+          "Environmental Impact Statement": 1
         }
       },
       "salmon-challis": {
@@ -30374,9 +30376,10 @@
         "total": 24,
         "taking_comments": 0,
         "by_analysis_type": {
-          "Environmental Assessment": 2,
+          "Environmental Assessment": 1,
           "Categorical Exclusion": 11,
-          "Decision Memo": 11
+          "Unknown": 10,
+          "Decision Memo": 2
         }
       },
       "sawtooth": {
@@ -30384,7 +30387,7 @@
         "total": 16,
         "taking_comments": 0,
         "by_analysis_type": {
-          "Decision Memo": 4,
+          "Unknown": 4,
           "Environmental Impact Statement": 1,
           "Categorical Exclusion": 10,
           "Environmental Assessment": 1
@@ -30395,9 +30398,10 @@
         "total": 10,
         "taking_comments": 0,
         "by_analysis_type": {
-          "Decision Memo": 4,
+          "Decision Memo": 3,
           "Categorical Exclusion": 3,
-          "Environmental Assessment": 3
+          "Unknown": 2,
+          "Environmental Assessment": 2
         }
       },
       "wallowa-whitman": {
@@ -30405,10 +30409,10 @@
         "total": 19,
         "taking_comments": 0,
         "by_analysis_type": {
-          "Environmental Assessment": 7,
-          "Decision Memo": 7,
+          "Unknown": 7,
+          "Decision Memo": 4,
           "Categorical Exclusion": 4,
-          "Environmental Impact Statement": 1
+          "Environmental Assessment": 4
         }
       },
       "fremont-umatilla": {
@@ -30416,10 +30420,11 @@
         "total": 28,
         "taking_comments": 1,
         "by_analysis_type": {
-          "Decision Memo": 13,
+          "Decision Memo": 7,
           "Categorical Exclusion": 4,
-          "Environmental Assessment": 9,
-          "Environmental Impact Statement": 2
+          "Unknown": 9,
+          "Environmental Assessment": 7,
+          "Environmental Impact Statement": 1
         }
       },
       "deschutes": {
@@ -30428,7 +30433,8 @@
         "taking_comments": 0,
         "by_analysis_type": {
           "Categorical Exclusion": 4,
-          "Environmental Assessment": 9
+          "Environmental Assessment": 8,
+          "Unknown": 1
         }
       },
       "mthood": {
@@ -30436,9 +30442,9 @@
         "total": 19,
         "taking_comments": 1,
         "by_analysis_type": {
-          "Decision Memo": 2,
+          "Unknown": 4,
           "Categorical Exclusion": 10,
-          "Environmental Assessment": 5,
+          "Environmental Assessment": 3,
           "Environmental Impact Statement": 2
         }
       },
@@ -30449,7 +30455,8 @@
         "by_analysis_type": {
           "Decision Memo": 3,
           "Categorical Exclusion": 6,
-          "Environmental Assessment": 2
+          "Environmental Assessment": 1,
+          "Unknown": 1
         }
       },
       "willamette": {
@@ -30458,9 +30465,9 @@
         "taking_comments": 0,
         "by_analysis_type": {
           "Categorical Exclusion": 9,
-          "Decision Memo": 16,
-          "Environmental Assessment": 14,
-          "Environmental Impact Statement": 1
+          "Unknown": 17,
+          "Decision Memo": 6,
+          "Environmental Assessment": 8
         }
       },
       "malheur": {
@@ -30468,9 +30475,9 @@
         "total": 6,
         "taking_comments": 0,
         "by_analysis_type": {
-          "Decision Memo": 2,
+          "Decision Memo": 1,
           "Environmental Impact Statement": 1,
-          "Environmental Assessment": 3
+          "Unknown": 4
         }
       },
       "siuslaw": {
@@ -30479,8 +30486,9 @@
         "taking_comments": 0,
         "by_analysis_type": {
           "Categorical Exclusion": 2,
-          "Environmental Assessment": 5,
-          "Decision Memo": 3
+          "Environmental Assessment": 4,
+          "Unknown": 3,
+          "Decision Memo": 1
         }
       },
       "sixrivers-mendocino": {
@@ -30489,8 +30497,9 @@
         "taking_comments": 0,
         "by_analysis_type": {
           "Categorical Exclusion": 5,
-          "Decision Memo": 7,
-          "Environmental Assessment": 5
+          "Unknown": 6,
+          "Environmental Assessment": 4,
+          "Decision Memo": 2
         }
       },
       "shasta-trinity": {
@@ -30499,8 +30508,9 @@
         "taking_comments": 0,
         "by_analysis_type": {
           "Categorical Exclusion": 5,
-          "Decision Memo": 8,
-          "Environmental Assessment": 10
+          "Unknown": 8,
+          "Environmental Assessment": 5,
+          "Decision Memo": 5
         }
       },
       "klamath": {
@@ -30509,8 +30519,8 @@
         "taking_comments": 0,
         "by_analysis_type": {
           "Categorical Exclusion": 5,
-          "Environmental Assessment": 6,
-          "Decision Memo": 1
+          "Environmental Assessment": 5,
+          "Unknown": 2
         }
       },
       "lassen-modoc": {
@@ -30518,9 +30528,10 @@
         "total": 27,
         "taking_comments": 0,
         "by_analysis_type": {
-          "Environmental Assessment": 13,
+          "Unknown": 17,
           "Categorical Exclusion": 4,
-          "Decision Memo": 10
+          "Environmental Assessment": 4,
+          "Decision Memo": 2
         }
       },
       "plumas": {
@@ -30529,21 +30540,21 @@
         "taking_comments": 0,
         "by_analysis_type": {
           "Categorical Exclusion": 2,
-          "Environmental Assessment": 3,
-          "Decision Memo": 2,
+          "Unknown": 4,
+          "Decision Memo": 1,
           "Environmental Impact Statement": 1
         }
       },
       "tahoe-eldorado": {
         "name": "Tahoe & Eldorado National Forests",
         "total": 35,
-        "taking_comments": 1,
+        "taking_comments": 0,
         "by_analysis_type": {
           "Categorical Exclusion": 11,
-          "Decision Memo": 12,
-          "Environmental Assessment": 7,
-          "Environmental Impact Statement": 4,
-          "Unknown": 1
+          "Decision Memo": 7,
+          "Environmental Assessment": 6,
+          "Environmental Impact Statement": 3,
+          "Unknown": 8
         }
       },
       "stanislaus": {
@@ -30552,9 +30563,8 @@
         "taking_comments": 1,
         "by_analysis_type": {
           "Categorical Exclusion": 4,
-          "Environmental Assessment": 5,
-          "Decision Memo": 1,
-          "Environmental Impact Statement": 1
+          "Unknown": 4,
+          "Environmental Assessment": 3
         }
       },
       "sierra": {
@@ -30563,8 +30573,8 @@
         "taking_comments": 0,
         "by_analysis_type": {
           "Categorical Exclusion": 7,
-          "Environmental Assessment": 5,
-          "Decision Memo": 5
+          "Environmental Assessment": 4,
+          "Unknown": 6
         }
       },
       "inyo-sequoia": {
@@ -30572,8 +30582,9 @@
         "total": 29,
         "taking_comments": 0,
         "by_analysis_type": {
-          "Decision Memo": 16,
-          "Environmental Assessment": 5,
+          "Decision Memo": 13,
+          "Unknown": 6,
+          "Environmental Assessment": 2,
           "Categorical Exclusion": 7,
           "Environmental Impact Statement": 1
         }
@@ -30584,7 +30595,7 @@
         "taking_comments": 0,
         "by_analysis_type": {
           "Categorical Exclusion": 5,
-          "Decision Memo": 5,
+          "Unknown": 5,
           "Environmental Assessment": 1
         }
       },
@@ -30593,8 +30604,9 @@
         "total": 14,
         "taking_comments": 0,
         "by_analysis_type": {
-          "Decision Memo": 7,
-          "Environmental Assessment": 6,
+          "Decision Memo": 6,
+          "Unknown": 4,
+          "Environmental Assessment": 3,
           "Categorical Exclusion": 1
         }
       },
@@ -30603,8 +30615,7 @@
         "total": 12,
         "taking_comments": 0,
         "by_analysis_type": {
-          "Decision Memo": 11,
-          "Environmental Assessment": 1
+          "Unknown": 12
         }
       },
       "tongass": {
@@ -30612,10 +30623,9 @@
         "total": 31,
         "taking_comments": 0,
         "by_analysis_type": {
-          "Decision Memo": 9,
-          "Environmental Assessment": 4,
-          "Environmental Impact Statement": 5,
-          "Categorical Exclusion": 13
+          "Unknown": 15,
+          "Categorical Exclusion": 13,
+          "Environmental Impact Statement": 3
         }
       }
     }
