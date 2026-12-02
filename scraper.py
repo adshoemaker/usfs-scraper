@@ -56,6 +56,13 @@ HEADERS = {
 # Only fetch detail pages for these statuses
 MILESTONE_STATUSES = {"In Progress", "Developing Proposal"}
 
+# USFS renamed some project statuses on its site. Map new names onto the names the
+# rest of this code (and the public site) already understand. Add more here if the
+# "STATUS VALUES SEEN" line in the scraper log shows other new names.
+STATUS_ALIASES = {
+    "Analysis in Progress": "In Progress",
+}
+
 def get_scrape_flags() -> dict:
     """
     Returns flags controlling what this run does:
@@ -427,6 +434,14 @@ def scrape_forest(session: requests.Session, forest: dict,
                 description = find_description_text(h3.parent)
             if not description and h3.parent and h3.parent.parent:
                 description = find_description_text(h3.parent.parent)
+            # The status / unit / purpose tags still live as data-* attributes on the
+            # enclosing project card (div.wfs-project__teaser). Read them from there.
+            teaser = (link_tag.find_parent("div", class_="wfs-project__teaser")
+                      or h3.find_parent("div", class_="wfs-project__teaser"))
+            status  = (teaser.get("data-status", "") if teaser else "").strip()
+            status  = STATUS_ALIASES.get(status, status)
+            unit    = (teaser.get("data-unit", "") if teaser else "").strip()
+            purpose = (teaser.get("data-purposeid", "") if teaser else "").strip()
             projects.append({
                 "forest_name":  forest["name"],
                 "forest_code":  forest["code"],
@@ -435,9 +450,9 @@ def scrape_forest(session: requests.Session, forest: dict,
                 "project_name": name,
                 "project_url":  project_url,
                 "description":  description,
-                "status":       "",
-                "unit":         "",
-                "purpose":      "",
+                "status":       status,
+                "unit":         unit,
+                "purpose":      purpose,
                 "scraped_at":   datetime.datetime.now(datetime.timezone.utc).isoformat(),
                 "milestones":   [],
             })
@@ -446,6 +461,7 @@ def scrape_forest(session: requests.Session, forest: dict,
         if not projects:
             for wrapper in soup.find_all("div", class_="wfs-project__teaser"):
                 status  = wrapper.get("data-status", "").strip()
+                status  = STATUS_ALIASES.get(status, status)
                 unit    = wrapper.get("data-unit", "").strip()
                 purpose = wrapper.get("data-purposeid", "").strip()
                 link_tag = wrapper.find("a", href=True)
@@ -870,6 +886,9 @@ def run_scraper():
 
     # Deduplicate multi-forest projects
     all_projects = deduplicate_projects(all_projects)
+    import collections as _c
+    print("STATUS VALUES SEEN:", dict(_c.Counter(p.get("status", "") for p in all_projects)))
+    print("PROJECTS WITH PURPOSE:", sum(1 for p in all_projects if p.get("purpose")), "of", len(all_projects))
     print(f"  After dedup: {len(all_projects)} unique projects")
 
     # Build JSON including first_seen and milestones
