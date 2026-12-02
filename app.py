@@ -178,30 +178,32 @@ def _block_abusive_clients():
     ip = request.remote_addr or ""
     ua_raw = request.headers.get("User-Agent") or ""
     ua = ua_raw.lower()
-    if request.path == "/":
-        # Temporary diagnostics: shows who is hitting the home page in Deploy Logs.
-        print(
-            f"CLIENT ip={ip} xff={(request.headers.get('X-Forwarded-For') or '')[:120]!r} "
-            f"xreal={request.headers.get('X-Real-Ip')!r} ua={ua_raw[:200]!r} "
-            f"referer={(request.headers.get('Referer') or '')[:80]!r}",
-            flush=True,
-        )
+    referer = request.headers.get("Referer") or ""
+
     # Filter gate: the scraper walks thousands of filter URLs (/?forests=...)
     # from a different IP each time, sending no Referer and no cookies. People
     # clicking around the site always send a Referer; returning visitors have the
-    # cookie set below. Set FILTER_GATE=0 in Railway Variables to turn this off.
-    if (_FILTER_GATE and request.method == "GET" and request.path == "/"
-            and request.query_string
-            and not request.headers.get("Referer")
-            and not request.cookies.get("lfdc_ok")):
+    # cookie set on the home page. Set FILTER_GATE=0 in Railway Variables to turn this off.
+    gate_block = bool(
+        _FILTER_GATE and request.method == "GET" and request.path == "/"
+        and request.query_string and not referer and not request.cookies.get("lfdc_ok")
+    )
+    list_block = bool(
+        any(ip.startswith(p) for p in _BLOCKED_IP_PREFIXES) or any(u in ua for u in _BLOCKED_UA)
+    ) if (_BLOCKED_IP_PREFIXES or _BLOCKED_UA) else False
+
+    if request.path == "/":
+        # Temporary diagnostics: who is hitting the home page, and what we did about it.
+        decision = "BLOCK-gate" if gate_block else ("BLOCK-list" if list_block else "SERVE")
+        print(f"CLIENT {decision} ip={ip} ua={ua_raw[:90]!r} referer={referer[:60]!r}", flush=True)
+
+    if gate_block:
         return Response(
             '<!doctype html><meta charset="utf-8"><title>LFDC NEPA Tracker</title>'
             '<p style="font-family:sans-serif;margin:2em">Please open the '
             '<a href="/">main tracker page</a> first, then use the filters.</p>',
             status=403, mimetype="text/html")
-    if not (_BLOCKED_IP_PREFIXES or _BLOCKED_UA):
-        return None
-    if any(ip.startswith(p) for p in _BLOCKED_IP_PREFIXES) or any(u in ua for u in _BLOCKED_UA):
+    if list_block:
         return Response("Forbidden", status=403, mimetype="text/plain")  # tiny response
     return None
 
