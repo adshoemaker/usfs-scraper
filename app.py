@@ -145,6 +145,24 @@ else:
             return decorator
     limiter = _NoopLimiter()
 
+# Optional blocklist, set in Railway Variables (no redeploy of code needed):
+#   BLOCKED_IP_PREFIXES="152.233.30.,152.233.68."   (comma-separated, prefix match)
+#   BLOCKED_UA_SUBSTRINGS="somebot,python-requests"  (case-insensitive)
+_BLOCKED_IP_PREFIXES = [x.strip() for x in os.environ.get("BLOCKED_IP_PREFIXES", "").split(",") if x.strip()]
+_BLOCKED_UA = [x.strip().lower() for x in os.environ.get("BLOCKED_UA_SUBSTRINGS", "").split(",") if x.strip()]
+
+
+@app.before_request
+def _block_abusive_clients():
+    if not (_BLOCKED_IP_PREFIXES or _BLOCKED_UA):
+        return None
+    ip = request.remote_addr or ""
+    ua = (request.headers.get("User-Agent") or "").lower()
+    if any(ip.startswith(p) for p in _BLOCKED_IP_PREFIXES) or any(u in ua for u in _BLOCKED_UA):
+        return Response("Forbidden", status=403, mimetype="text/plain")  # tiny response
+    return None
+
+
 STATUS_COLORS = {
     "Developing Proposal": "#9b72d8",
     "In Progress":         "#4a90d9",
