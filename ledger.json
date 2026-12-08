@@ -47,6 +47,14 @@
     "name": "IPNF Forestwide Prescribed Fire",
     "status": "Finding/Decision Complete"
   },
+  "https://www.fs.usda.gov/r01/idahopanhandle/projects/466973": {
+    "analysis_type": "Categorical Exclusion",
+    "first_seen": "2026-12-08",
+    "forest_code": "nezperce-ipnf",
+    "forest_name": "Nez Perce-CW & Idaho Panhandle",
+    "name": "Elk Mountain Exploration Project",
+    "status": "Pre NEPA"
+  },
   "https://www.fs.usda.gov/r01/idahopanhandle/projects/60853": {
     "analysis_type": "Environmental Assessment",
     "first_seen": "2026-09-07",
@@ -1849,7 +1857,7 @@
     "forest_code": "lospadres",
     "forest_name": "Los Padres National Forest",
     "name": "Botanicals Trail Adoption",
-    "status": "Pre NEPA"
+    "status": "Finding/Decision Complete"
   },
   "https://www.fs.usda.gov/r05/lospadres/projects/58213": {
     "analysis_type": "Decision Memo",
@@ -2871,6 +2879,14 @@
     "name": "Evergreen Lodge New Well",
     "status": "Pre NEPA"
   },
+  "https://www.fs.usda.gov/r05/stanislaus/projects/475744": {
+    "analysis_type": "Categorical Exclusion",
+    "first_seen": "2026-12-08",
+    "forest_code": "stanislaus",
+    "forest_name": "Stanislaus National Forest",
+    "name": "Upper Hwy. 108 Non-Motorized Trails",
+    "status": "Pre NEPA"
+  },
   "https://www.fs.usda.gov/r05/stanislaus/projects/61982": {
     "analysis_type": "Decision Memo",
     "first_seen": "2026-09-08",
@@ -3857,7 +3873,7 @@
     "forest_code": "giffordpinchot",
     "forest_name": "Gifford Pinchot National Forest",
     "name": "Review of Wind River Consent to Geothermal Lease Request",
-    "status": "Pre NEPA"
+    "status": "In Progress"
   },
   "https://www.fs.usda.gov/r06/giffordpinchot/projects/305289": {
     "analysis_type": "Environmental Impact Statement",
