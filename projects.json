@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-10T09:54:35.228487+00:00",
-  "total_projects": 262,
+  "scraped_at": "2026-12-11T11:37:59.928597+00:00",
+  "total_projects": 266,
   "forests_scraped": 32,
   "projects": [
     {
@@ -660,7 +660,7 @@
       "status": "Pre NEPA",
       "unit": "Mt. Adams Ranger District",
       "purpose": "Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-10T05:10:01.163831+00:00",
+      "scraped_at": "2026-12-11T07:02:41.475615+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -698,7 +698,7 @@
       "status": "Pre NEPA",
       "unit": "Mt. Adams Ranger District",
       "purpose": "Recreation management",
-      "scraped_at": "2026-12-10T05:10:01.163915+00:00",
+      "scraped_at": "2026-12-11T07:02:41.475694+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -736,7 +736,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Mt. Adams Ranger District",
       "purpose": "Grazing management",
-      "scraped_at": "2026-12-10T05:10:01.163983+00:00",
+      "scraped_at": "2026-12-11T07:02:41.475766+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -774,7 +774,7 @@
       "status": "In Progress",
       "unit": "Gifford Pinchot National Forest",
       "purpose": "Minerals and geology",
-      "scraped_at": "2026-12-10T05:10:01.164049+00:00",
+      "scraped_at": "2026-12-11T07:02:41.475814+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -812,7 +812,7 @@
       "status": "Pre NEPA",
       "unit": "Gifford Pinchot National Forest",
       "purpose": "Regulations, directives, orders",
-      "scraped_at": "2026-12-10T05:10:01.164116+00:00",
+      "scraped_at": "2026-12-11T07:02:41.475857+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -850,7 +850,7 @@
       "status": "Pre NEPA",
       "unit": "Mt. Adams Ranger District",
       "purpose": "Wildlife, fish, rare plants",
-      "scraped_at": "2026-12-10T05:10:01.164183+00:00",
+      "scraped_at": "2026-12-11T07:02:41.475899+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -888,7 +888,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Mt. Adams Ranger District",
       "purpose": "Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-10T05:10:01.164249+00:00",
+      "scraped_at": "2026-12-11T07:02:41.475939+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -926,7 +926,7 @@
       "status": "",
       "unit": "",
       "purpose": "",
-      "scraped_at": "2026-12-10T05:19:10.086150+00:00",
+      "scraped_at": "2026-12-11T07:14:04.086741+00:00",
       "milestones": [],
       "analysis_type": "",
       "ce_citation": "",
@@ -947,7 +947,7 @@
       "status": "Pre NEPA",
       "unit": "Colville National Forest",
       "purpose": "Recreation management",
-      "scraped_at": "2026-12-10T05:19:10.086308+00:00",
+      "scraped_at": "2026-12-11T07:14:04.086847+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -985,7 +985,7 @@
       "status": "Pre NEPA",
       "unit": "Newport Ranger District",
       "purpose": "Watershed management|Wildlife, fish, rare plants",
-      "scraped_at": "2026-12-10T05:19:10.086379+00:00",
+      "scraped_at": "2026-12-11T07:14:04.086890+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -1023,7 +1023,7 @@
       "status": "Pre NEPA",
       "unit": "Newport Ranger District",
       "purpose": "Vegetation management (other than forest products)|Wildlife, fish, rare plants",
-      "scraped_at": "2026-12-10T05:19:10.086452+00:00",
+      "scraped_at": "2026-12-11T07:14:04.086931+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -1061,7 +1061,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Tonasket Ranger District",
       "purpose": "Forest products|Fuels management",
-      "scraped_at": "2026-12-10T05:19:10.086524+00:00",
+      "scraped_at": "2026-12-11T07:14:04.086970+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -1099,7 +1099,7 @@
       "status": "Pre NEPA",
       "unit": "Newport Ranger District",
       "purpose": "",
-      "scraped_at": "2026-12-10T05:19:10.086633+00:00",
+      "scraped_at": "2026-12-11T07:14:04.087009+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -1137,7 +1137,7 @@
       "status": "",
       "unit": "",
       "purpose": "",
-      "scraped_at": "2026-12-10T05:29:10.344104+00:00",
+      "scraped_at": "2026-12-11T07:22:02.880481+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -1169,13 +1169,89 @@
       "forest_code": "nezperce-ipnf",
       "region": "R01",
       "state": "ID",
+      "project_name": "Feather Creek Landscape Restoration Project",
+      "project_url": "https://www.fs.usda.gov/r01/nezperce-clearwater/projects/302702",
+      "description": "Relocate FSR 377 out of floodplain to promote restoration. Promote forest resiliency with 637 acres of regen., 52 acres commercial thin, 2208 acres non-commercial thinning. Mechanical and hand fuel treatments on 800 in WUI.",
+      "status": "Finding/Decision Complete",
+      "unit": "Palouse Ranger District",
+      "purpose": "Fuels management|Road management|Watershed management",
+      "scraped_at": "2026-12-11T07:22:02.880595+00:00",
+      "milestones": [
+        {
+          "milestone": "NEPA Start Date",
+          "date": "7/14/2026",
+          "estimated": false
+        },
+        {
+          "milestone": "Finding/Decision Date",
+          "date": "11/12/2026",
+          "estimated": false
+        }
+      ],
+      "analysis_type": "Environmental Assessment",
+      "ce_citation": "",
+      "location_summary": "T:\\FS\\NFS\\NezPerceClearwater\\Project\\Palouse\\FeatherCreek\\Planning\\Data\\Offline\\NFMA Analysis Project Area\\FeatherCrNFMAsilvicultureAnalysisArea",
+      "accepting_comments": false,
+      "comment_deadline": "",
+      "first_seen": "2026-10-15",
+      "most_recent_activity": [
+        {
+          "milestone": "Finding/Decision Date",
+          "date": "11/12/2026",
+          "estimated": false
+        }
+      ]
+    },
+    {
+      "forest_name": "Nez Perce-CW & Idaho Panhandle",
+      "forest_code": "nezperce-ipnf",
+      "region": "R01",
+      "state": "ID",
+      "project_name": "Wepah Salvage",
+      "project_url": "https://www.fs.usda.gov/r01/nezperce-clearwater/projects/370312",
+      "description": "Salvage of 555 acres of trees as a result of White Pine Fire with intermediate and regeneration harvest. Road maintenance on 21 miles of road, and 9 miles of temporary roads. Bridge replacement on trail #221-A and visitor parking improvements at Giant White Pine Trailhead.",
+      "status": "Finding/Decision Complete",
+      "unit": "Palouse Ranger District",
+      "purpose": "Facility management|Forest products|Recreation management",
+      "scraped_at": "2026-12-11T07:22:02.880636+00:00",
+      "milestones": [
+        {
+          "milestone": "NEPA Start Date",
+          "date": "7/22/2026",
+          "estimated": false
+        },
+        {
+          "milestone": "Finding/Decision Date",
+          "date": "9/11/2026",
+          "estimated": false
+        }
+      ],
+      "analysis_type": "Environmental Assessment",
+      "ce_citation": "",
+      "location_summary": "The area is generally located approximately 7 air miles northeast of Harvard, ID, approximately 3.5 air miles southwest of Bald Mountain lookout, and approximately 1.5 air miles from White Pine Campground and Highway 6.",
+      "accepting_comments": false,
+      "comment_deadline": "",
+      "first_seen": "2026-09-06",
+      "most_recent_activity": [
+        {
+          "milestone": "Finding/Decision Date",
+          "date": "9/11/2026",
+          "estimated": false
+        }
+      ]
+    },
+    {
+      "forest_name": "Nez Perce-CW & Idaho Panhandle",
+      "forest_code": "nezperce-ipnf",
+      "region": "R01",
+      "state": "ID",
       "project_name": "Bonehead Hill Blowdown Salvage",
       "project_url": "https://www.fs.usda.gov/r01/idahopanhandle/projects/294259",
       "description": "We propose to salvage currently identified blown down and damaged trees near Avery, Idaho in response to a severe wind event in December 2025 that caused substantial mortality and damage to forested vegetation.",
       "status": "Finding/Decision Complete",
       "unit": "St. Joe Ranger District",
       "purpose": "Forest products|Fuels management|Regulations, directives, orders|Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-10T05:29:10.344213+00:00",
+      "scraped_at": "2026-12-11T07:22:03.055791+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -1213,7 +1289,7 @@
       "status": "Pre NEPA",
       "unit": "Sandpoint Ranger District",
       "purpose": "Forest products|Fuels management|Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-10T05:29:10.344285+00:00",
+      "scraped_at": "2026-12-11T07:22:03.055834+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -1251,7 +1327,7 @@
       "status": "Pre NEPA",
       "unit": "Coeur d'Alene River Ranger District",
       "purpose": "Minerals and geology",
-      "scraped_at": "2026-12-10T05:29:10.344353+00:00",
+      "scraped_at": "2026-12-11T07:22:03.055874+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -1289,7 +1365,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Idaho Panhandle National Forests",
       "purpose": "Fuels management|Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-10T05:29:10.344421+00:00",
+      "scraped_at": "2026-12-11T07:22:03.055911+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -1327,7 +1403,7 @@
       "status": "Pre NEPA",
       "unit": "Cascade Ranger District",
       "purpose": "Minerals and geology",
-      "scraped_at": "2026-12-10T05:37:07.924263+00:00",
+      "scraped_at": "2026-12-11T07:33:26.179616+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -1365,7 +1441,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Emmett Ranger District",
       "purpose": "Forest products|Fuels management",
-      "scraped_at": "2026-12-10T05:37:07.924360+00:00",
+      "scraped_at": "2026-12-11T07:33:26.179680+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -1403,7 +1479,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Council Ranger District",
       "purpose": "Recreation management",
-      "scraped_at": "2026-12-10T05:37:08.009742+00:00",
+      "scraped_at": "2026-12-11T07:33:26.393190+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -1441,7 +1517,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Council Ranger District",
       "purpose": "Forest products",
-      "scraped_at": "2026-12-10T05:37:08.009830+00:00",
+      "scraped_at": "2026-12-11T07:33:26.393287+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -1479,7 +1555,7 @@
       "status": "Pre NEPA",
       "unit": "Krassel Ranger District",
       "purpose": "Recreation management|Road management",
-      "scraped_at": "2026-12-10T05:37:08.009901+00:00",
+      "scraped_at": "2026-12-11T07:33:26.393331+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -1517,7 +1593,7 @@
       "status": "Pre NEPA",
       "unit": "New Meadows Ranger District",
       "purpose": "Special use management",
-      "scraped_at": "2026-12-10T05:37:08.009971+00:00",
+      "scraped_at": "2026-12-11T07:33:26.393372+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -1555,7 +1631,7 @@
       "status": "Pre NEPA",
       "unit": "Weiser Ranger District",
       "purpose": "Minerals and geology",
-      "scraped_at": "2026-12-10T05:37:08.010041+00:00",
+      "scraped_at": "2026-12-11T07:33:26.393412+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -1593,7 +1669,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Council Ranger District",
       "purpose": "Grazing management",
-      "scraped_at": "2026-12-10T05:37:08.010110+00:00",
+      "scraped_at": "2026-12-11T07:33:26.393450+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -1631,7 +1707,7 @@
       "status": "Finding/Decision Complete",
       "unit": "New Meadows Ranger District",
       "purpose": "Forest products",
-      "scraped_at": "2026-12-10T05:37:08.010180+00:00",
+      "scraped_at": "2026-12-11T07:33:26.393489+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -1669,7 +1745,7 @@
       "status": "Finding/Decision Complete",
       "unit": "McCall Ranger District",
       "purpose": "Minerals and geology",
-      "scraped_at": "2026-12-10T05:37:08.010247+00:00",
+      "scraped_at": "2026-12-11T07:33:26.393528+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -1707,7 +1783,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Weiser Ranger District",
       "purpose": "Recreation management",
-      "scraped_at": "2026-12-10T05:37:08.010314+00:00",
+      "scraped_at": "2026-12-11T07:33:26.393566+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -1745,7 +1821,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Weiser Ranger District",
       "purpose": "Forest products",
-      "scraped_at": "2026-12-10T05:37:08.010379+00:00",
+      "scraped_at": "2026-12-11T07:33:26.393606+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -1783,7 +1859,7 @@
       "status": "Finding/Decision Complete",
       "unit": "McCall Ranger District",
       "purpose": "Minerals and geology",
-      "scraped_at": "2026-12-10T05:37:08.010446+00:00",
+      "scraped_at": "2026-12-11T07:33:26.393643+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -1821,7 +1897,7 @@
       "status": "Pre NEPA",
       "unit": "Ashton/Island Park Ranger District",
       "purpose": "Grazing management",
-      "scraped_at": "2026-12-10T05:53:05.613036+00:00",
+      "scraped_at": "2026-12-11T07:49:23.810829+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -1859,7 +1935,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Montpelier Ranger District",
       "purpose": "Grazing management",
-      "scraped_at": "2026-12-10T05:53:05.613120+00:00",
+      "scraped_at": "2026-12-11T07:49:23.810889+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -1897,7 +1973,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Montpelier Ranger District",
       "purpose": "Recreation management",
-      "scraped_at": "2026-12-10T05:53:05.613187+00:00",
+      "scraped_at": "2026-12-11T07:49:23.810929+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -1935,7 +2011,7 @@
       "status": "Pre NEPA",
       "unit": "Soda Springs Ranger District",
       "purpose": "Minerals and geology",
-      "scraped_at": "2026-12-10T05:53:05.613254+00:00",
+      "scraped_at": "2026-12-11T07:49:23.810968+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -1973,7 +2049,7 @@
       "status": "Pre NEPA",
       "unit": "Teton Basin Ranger District",
       "purpose": "Facility management|Recreation management|Road management|Special use management",
-      "scraped_at": "2026-12-10T05:53:05.613321+00:00",
+      "scraped_at": "2026-12-11T07:49:23.811008+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -2011,7 +2087,7 @@
       "status": "Pre NEPA",
       "unit": "Ashton/Island Park Ranger District",
       "purpose": "Fuels management|Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-10T05:53:05.613393+00:00",
+      "scraped_at": "2026-12-11T07:49:23.811064+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -2049,7 +2125,7 @@
       "status": "Pre NEPA",
       "unit": "Dubois Ranger District",
       "purpose": "Grazing management",
-      "scraped_at": "2026-12-10T05:53:05.613461+00:00",
+      "scraped_at": "2026-12-11T07:49:23.811109+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -2087,7 +2163,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Dubois Ranger District",
       "purpose": "Grazing management",
-      "scraped_at": "2026-12-10T05:53:05.613525+00:00",
+      "scraped_at": "2026-12-11T07:49:23.811151+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -2125,7 +2201,7 @@
       "status": "Finding/Decision Complete",
       "unit": "North Fork Ranger District",
       "purpose": "Minerals and geology",
-      "scraped_at": "2026-12-10T06:03:21.623591+00:00",
+      "scraped_at": "2026-12-11T07:58:34.270295+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -2163,7 +2239,7 @@
       "status": "Pre NEPA",
       "unit": "Middle Fork Ranger District",
       "purpose": "Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-10T06:03:21.623677+00:00",
+      "scraped_at": "2026-12-11T07:58:34.270353+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -2201,7 +2277,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Challis-Yankee Fork Ranger District",
       "purpose": "Recreation management",
-      "scraped_at": "2026-12-10T06:03:21.623748+00:00",
+      "scraped_at": "2026-12-11T07:58:34.270394+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -2239,7 +2315,7 @@
       "status": "Pre NEPA",
       "unit": "Challis-Yankee Fork Ranger District",
       "purpose": "Forest products|Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-10T06:03:21.623816+00:00",
+      "scraped_at": "2026-12-11T07:58:34.270433+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -2277,7 +2353,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Salmon-Cobalt Ranger District",
       "purpose": "Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-10T06:03:21.623884+00:00",
+      "scraped_at": "2026-12-11T07:58:34.270472+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -2315,7 +2391,7 @@
       "status": "Pre NEPA",
       "unit": "Salmon-Cobalt Ranger District",
       "purpose": "Fuels management|Land management planning",
-      "scraped_at": "2026-12-10T06:03:21.623953+00:00",
+      "scraped_at": "2026-12-11T07:58:34.270511+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -2353,7 +2429,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Challis-Yankee Fork Ranger District",
       "purpose": "Recreation management|Wildlife, fish, rare plants",
-      "scraped_at": "2026-12-10T06:03:21.624020+00:00",
+      "scraped_at": "2026-12-11T07:58:34.270551+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -2391,7 +2467,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Leadore Ranger District",
       "purpose": "Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-10T06:03:21.624086+00:00",
+      "scraped_at": "2026-12-11T07:58:34.270590+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -2429,7 +2505,7 @@
       "status": "Pre NEPA",
       "unit": "Leadore Ranger District",
       "purpose": "Facility management",
-      "scraped_at": "2026-12-10T06:03:21.624153+00:00",
+      "scraped_at": "2026-12-11T07:58:34.270628+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -2467,7 +2543,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Salmon-Cobalt Ranger District",
       "purpose": "Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-10T06:03:21.624219+00:00",
+      "scraped_at": "2026-12-11T07:58:34.270667+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -2505,7 +2581,7 @@
       "status": "Finding/Decision Complete",
       "unit": "North Fork Ranger District",
       "purpose": "Recreation management",
-      "scraped_at": "2026-12-10T06:03:21.624285+00:00",
+      "scraped_at": "2026-12-11T07:58:34.270705+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -2543,7 +2619,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Salmon-Cobalt Ranger District",
       "purpose": "Recreation management",
-      "scraped_at": "2026-12-10T06:03:21.624399+00:00",
+      "scraped_at": "2026-12-11T07:58:34.270795+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -3037,7 +3113,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Wild Rivers Ranger District",
       "purpose": "Minerals and geology",
-      "scraped_at": "2026-12-10T06:30:50.755536+00:00",
+      "scraped_at": "2026-12-11T08:15:28.481113+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -3075,7 +3151,7 @@
       "status": "Finding/Decision Complete",
       "unit": "High Cascades Ranger District",
       "purpose": "Minerals and geology",
-      "scraped_at": "2026-12-10T06:30:50.755638+00:00",
+      "scraped_at": "2026-12-11T08:15:28.481177+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -3113,7 +3189,7 @@
       "status": "Pre NEPA",
       "unit": "Wild Rivers Ranger District",
       "purpose": "",
-      "scraped_at": "2026-12-10T06:30:50.755708+00:00",
+      "scraped_at": "2026-12-11T08:15:28.481220+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -3151,7 +3227,7 @@
       "status": "Pre NEPA",
       "unit": "High Cascades Ranger District",
       "purpose": "Forest products|Fuels management|Grazing management|Heritage resource management|Recreation management|Special area management|Vegetation management (other than forest products)|Watershed management|Wildlife, fish, rare plants",
-      "scraped_at": "2026-12-10T06:30:50.755775+00:00",
+      "scraped_at": "2026-12-11T08:15:28.481261+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -3189,7 +3265,7 @@
       "status": "Pre NEPA",
       "unit": "Siskiyou Mountains Ranger District",
       "purpose": "Fuels management|Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-10T06:30:50.755842+00:00",
+      "scraped_at": "2026-12-11T08:15:28.481301+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -3227,7 +3303,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Hells Canyon National Recreation Area",
       "purpose": "Forest products|Fuels management",
-      "scraped_at": "2026-12-10T06:37:43.021093+00:00",
+      "scraped_at": "2026-12-11T08:22:21.358628+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -3265,7 +3341,7 @@
       "status": "Finding/Decision Complete",
       "unit": "WHITMAN RANGER DISTRICT",
       "purpose": "Fuels management|Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-10T06:37:43.021179+00:00",
+      "scraped_at": "2026-12-11T08:22:21.358690+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -3303,7 +3379,7 @@
       "status": "Pre NEPA",
       "unit": "Wallowa Valley Ranger District",
       "purpose": "Fuels management",
-      "scraped_at": "2026-12-10T06:37:43.021249+00:00",
+      "scraped_at": "2026-12-11T08:22:21.358749+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -3341,7 +3417,7 @@
       "status": "Pre NEPA",
       "unit": "La Grande Ranger District",
       "purpose": "Fuels management|Regulations, directives, orders|Vegetation management (other than forest products)|Watershed management|Wildlife, fish, rare plants",
-      "scraped_at": "2026-12-10T06:37:43.021317+00:00",
+      "scraped_at": "2026-12-11T08:22:21.358792+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -3379,7 +3455,7 @@
       "status": "Pre NEPA",
       "unit": "WHITMAN RANGER DISTRICT",
       "purpose": "Fuels management|Regulations, directives, orders|Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-10T06:37:43.021385+00:00",
+      "scraped_at": "2026-12-11T08:22:21.358833+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -3417,7 +3493,7 @@
       "status": "Pre NEPA",
       "unit": "La Grande Ranger District",
       "purpose": "Fuels management|Regulations, directives, orders|Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-10T06:37:43.021450+00:00",
+      "scraped_at": "2026-12-11T08:22:21.358876+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -3455,7 +3531,7 @@
       "status": "Pre NEPA",
       "unit": "Wallowa Valley Ranger District",
       "purpose": "Fuels management",
-      "scraped_at": "2026-12-10T06:37:43.021516+00:00",
+      "scraped_at": "2026-12-11T08:22:21.358916+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -3493,7 +3569,7 @@
       "status": "Pre NEPA",
       "unit": "Whitman Ranger District",
       "purpose": "Forest products|Fuels management|Recreation management|Vegetation management (other than forest products)|Watershed management|Wildlife, fish, rare plants",
-      "scraped_at": "2026-12-10T06:37:43.021602+00:00",
+      "scraped_at": "2026-12-11T08:22:21.358956+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -3531,7 +3607,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Klamath Ranger District",
       "purpose": "Fuels management|Recreation management|Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-10T06:46:48.444754+00:00",
+      "scraped_at": "2026-12-11T08:32:35.967130+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -3569,7 +3645,7 @@
       "status": "In Progress",
       "unit": "Klamath Ranger District",
       "purpose": "Fuels management",
-      "scraped_at": "2026-12-10T06:46:48.444845+00:00",
+      "scraped_at": "2026-12-11T08:32:35.967192+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -3607,7 +3683,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Bly Ranger District",
       "purpose": "Forest products|Fuels management|Land management planning|Vegetation management (other than forest products)|Wildlife, fish, rare plants",
-      "scraped_at": "2026-12-10T06:46:48.444916+00:00",
+      "scraped_at": "2026-12-11T08:32:35.967234+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -3645,7 +3721,7 @@
       "status": "Pre NEPA",
       "unit": "Fremont-Winema National Forest",
       "purpose": "Fuels management|Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-10T06:46:48.444985+00:00",
+      "scraped_at": "2026-12-11T08:32:35.967276+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -3683,7 +3759,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Chiloquin Ranger District",
       "purpose": "Forest products|Fuels management|Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-10T06:46:48.445049+00:00",
+      "scraped_at": "2026-12-11T08:32:35.967314+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -3711,6 +3787,234 @@
       ]
     },
     {
+      "forest_name": "Fremont-Winema & Umatilla NFs",
+      "forest_code": "fremont-umatilla",
+      "region": "R06",
+      "state": "OR",
+      "project_name": "54 North Fuels Reduction and Huckleberry Restoration Project",
+      "project_url": "https://www.fs.usda.gov/r06/umatilla/projects/300082",
+      "description": "To restore resilience in dry upland forests by protecting old trees, reducing surface fuels, reducing overall forest density, and shifting composition from intolerant to fire tolerant species. Improve habitat for huckleberry.",
+      "status": "Pre NEPA",
+      "unit": "North Fork John Day Ranger District",
+      "purpose": "Forest products|Fuels management|Heritage resource management|Vegetation management (other than forest products)",
+      "scraped_at": "2026-12-11T08:32:36.389627+00:00",
+      "milestones": [
+        {
+          "milestone": "NEPA Start Date",
+          "date": "2/27/2026",
+          "estimated": false
+        },
+        {
+          "milestone": "Finding/Decision Date",
+          "date": "",
+          "estimated": false
+        }
+      ],
+      "analysis_type": "Environmental Assessment",
+      "ce_citation": "",
+      "location_summary": "​The project is located on National Forest System land within the northeast portion of North Fork John Day Ranger District. The project area boundary is generally described as south and west to the district boundary from NFSR 5400, north to the junction of NFSR 5400 with NFSR 5427 and north and west to the district boundary from NFSR 5427.",
+      "accepting_comments": false,
+      "comment_deadline": "",
+      "first_seen": "2026-05-28",
+      "most_recent_activity": [
+        {
+          "milestone": "Finding/Decision Date",
+          "date": "",
+          "estimated": false
+        }
+      ]
+    },
+    {
+      "forest_name": "Fremont-Winema & Umatilla NFs",
+      "forest_code": "fremont-umatilla",
+      "region": "R06",
+      "state": "OR",
+      "project_name": "Battle Bruin Integrated Vegetation Management Project",
+      "project_url": "https://www.fs.usda.gov/r06/umatilla/projects/285597",
+      "description": "This project proposes to restore a healthy, diverse, and resilient forest ecosystem and create defensible fuel breaks for use during wildfire emergencies through the use of mechanical and non-mechanical thinning and fuels treatments, reforestation, and seeding and planting of native plants.",
+      "status": "Pre NEPA",
+      "unit": "North Fork John Day Ranger District",
+      "purpose": "Vegetation management (other than forest products)",
+      "scraped_at": "2026-12-11T08:32:36.389691+00:00",
+      "milestones": [
+        {
+          "milestone": "NEPA Start Date",
+          "date": "4/2/2026",
+          "estimated": false
+        },
+        {
+          "milestone": "Finding/Decision Date",
+          "date": "",
+          "estimated": false
+        }
+      ],
+      "analysis_type": "Environmental Assessment",
+      "ce_citation": "",
+      "location_summary": "East of County in Township 7 S, Range 32 E, Section 24; Township 7 S, Range 33 E, Sections 19-23 and 26-36; Township 8 S, Range 32 E, Sections 9-15 and 24-25, Township 8 S, Range 33 E, Sections 1-36; Township 8 S, Range 34 E, Sections 19 and 28-33; Township 9 S, Range 33 E, Sections 1-2; and Township 9 S, Range 34 E, Sections 3-10, 15-17, 20 and 21",
+      "accepting_comments": false,
+      "comment_deadline": "",
+      "first_seen": "2026-05-28",
+      "most_recent_activity": [
+        {
+          "milestone": "Finding/Decision Date",
+          "date": "",
+          "estimated": false
+        }
+      ]
+    },
+    {
+      "forest_name": "Fremont-Winema & Umatilla NFs",
+      "forest_code": "fremont-umatilla",
+      "region": "R06",
+      "state": "OR",
+      "project_name": "Blue Mountains Forest Plan Revision",
+      "project_url": "https://www.fs.usda.gov/r06/umatilla/projects/301397",
+      "description": "Land Management Plan revision for the Malheur, Umatilla, and Wallowa-Whitman National Forests, which will provide management direction on approximately 4.9 million acres of public lands. https://www.fs.usda.gov/r06/umatilla/planning/blue-mountains-forest-plan-revision",
+      "status": "Pre NEPA",
+      "unit": "Umatilla National Forest",
+      "purpose": "Land management planning",
+      "scraped_at": "2026-12-11T08:32:36.389753+00:00",
+      "milestones": [
+        {
+          "milestone": "NEPA Start Date",
+          "date": "8/5/2025",
+          "estimated": false
+        },
+        {
+          "milestone": "Finding/Decision Date",
+          "date": "",
+          "estimated": false
+        }
+      ],
+      "analysis_type": "Environmental Impact Statement",
+      "ce_citation": "",
+      "location_summary": "Malheur National, Umatilla, and Wallowa-Whitman National Forests",
+      "accepting_comments": false,
+      "comment_deadline": "",
+      "first_seen": "2026-05-28",
+      "most_recent_activity": [
+        {
+          "milestone": "Finding/Decision Date",
+          "date": "",
+          "estimated": false
+        }
+      ]
+    },
+    {
+      "forest_name": "Fremont-Winema & Umatilla NFs",
+      "forest_code": "fremont-umatilla",
+      "region": "R06",
+      "state": "OR",
+      "project_name": "Mottet Vegetation Management Project",
+      "project_url": "https://www.fs.usda.gov/r06/umatilla/projects/285608",
+      "description": "Vegetation management project for stand structure and composition, socioeconomics by providing timber products.",
+      "status": "Pre NEPA",
+      "unit": "Walla Walla Ranger District",
+      "purpose": "Vegetation management (other than forest products)",
+      "scraped_at": "2026-12-11T08:32:36.389798+00:00",
+      "milestones": [
+        {
+          "milestone": "NEPA Start Date",
+          "date": "2/16/2026",
+          "estimated": false
+        },
+        {
+          "milestone": "Finding/Decision Date",
+          "date": "",
+          "estimated": false
+        }
+      ],
+      "analysis_type": "Environmental Assessment",
+      "ce_citation": "",
+      "location_summary": "The planning area lies east of Tollgate, OR with the western project area boundary extending south along OR Hwy 204 to the Balloon Tree area, north of the Forest property line from balloon tree to the Fry Meadows area, eastern boundary from Fry Meadows north along the FSR 62 to the 6413 junction, and south of Mottet Campground and Wenaha-Tucannon Wilderness.",
+      "accepting_comments": false,
+      "comment_deadline": "",
+      "first_seen": "2026-05-28",
+      "most_recent_activity": [
+        {
+          "milestone": "Finding/Decision Date",
+          "date": "",
+          "estimated": false
+        }
+      ]
+    },
+    {
+      "forest_name": "Fremont-Winema & Umatilla NFs",
+      "forest_code": "fremont-umatilla",
+      "region": "R06",
+      "state": "OR",
+      "project_name": "Mt. Misery Snowshelter Relocation",
+      "project_url": "https://www.fs.usda.gov/r06/umatilla/projects/277309",
+      "description": "Mt. Misery Snowshelter proposed to be moved to reduce ongoing impacts and comply with NHPA.",
+      "status": "Pre NEPA",
+      "unit": "Pomeroy Ranger District",
+      "purpose": "",
+      "scraped_at": "2026-12-11T08:32:36.389838+00:00",
+      "milestones": [
+        {
+          "milestone": "NEPA Start Date",
+          "date": "4/27/2026",
+          "estimated": false
+        },
+        {
+          "milestone": "Finding/Decision Date",
+          "date": "",
+          "estimated": false
+        }
+      ],
+      "analysis_type": "Categorical Exclusion",
+      "ce_citation": "",
+      "location_summary": "",
+      "accepting_comments": false,
+      "comment_deadline": "",
+      "first_seen": "2026-05-28",
+      "most_recent_activity": [
+        {
+          "milestone": "Finding/Decision Date",
+          "date": "",
+          "estimated": false
+        }
+      ]
+    },
+    {
+      "forest_name": "Fremont-Winema & Umatilla NFs",
+      "forest_code": "fremont-umatilla",
+      "region": "R06",
+      "state": "OR",
+      "project_name": "Winter Wind Salvage CE",
+      "project_url": "https://www.fs.usda.gov/r06/umatilla/projects/274338",
+      "description": "WWRD is proposing a salvage operation to remove debris from a wind blowdown event.",
+      "status": "Finding/Decision Complete",
+      "unit": "Walla Walla Ranger District",
+      "purpose": "Forest products|Road management|Vegetation management (other than forest products)",
+      "scraped_at": "2026-12-11T08:32:36.389878+00:00",
+      "milestones": [
+        {
+          "milestone": "NEPA Start Date",
+          "date": "4/23/2026",
+          "estimated": false
+        },
+        {
+          "milestone": "Finding/Decision Date",
+          "date": "6/30/2026",
+          "estimated": false
+        }
+      ],
+      "analysis_type": "Categorical Exclusion",
+      "ce_citation": "BLM I(1) (516 DM 11.9)",
+      "location_summary": "WWRD",
+      "accepting_comments": false,
+      "comment_deadline": "",
+      "first_seen": "2026-07-01",
+      "most_recent_activity": [
+        {
+          "milestone": "Finding/Decision Date",
+          "date": "6/30/2026",
+          "estimated": false
+        }
+      ]
+    },
+    {
       "forest_name": "Deschutes National Forest",
       "forest_code": "deschutes",
       "region": "R06",
@@ -3721,7 +4025,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Crescent Ranger District",
       "purpose": "Special use management",
-      "scraped_at": "2026-12-10T06:56:51.498146+00:00",
+      "scraped_at": "2026-12-11T08:46:16.974508+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -3759,7 +4063,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Crescent Ranger District",
       "purpose": "Special use management",
-      "scraped_at": "2026-12-10T06:56:51.498235+00:00",
+      "scraped_at": "2026-12-11T08:46:16.974569+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -3797,7 +4101,7 @@
       "status": "Pre NEPA",
       "unit": "Deschutes National Forest",
       "purpose": "Minerals and geology",
-      "scraped_at": "2026-12-10T06:56:51.498307+00:00",
+      "scraped_at": "2026-12-11T08:46:16.974611+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -3835,7 +4139,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Sisters Ranger District",
       "purpose": "Forest products|Fuels management|Road management",
-      "scraped_at": "2026-12-10T06:56:51.498379+00:00",
+      "scraped_at": "2026-12-11T08:46:16.974653+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -3873,7 +4177,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Deschutes National Forest",
       "purpose": "Land ownership management",
-      "scraped_at": "2026-12-10T06:56:51.498449+00:00",
+      "scraped_at": "2026-12-11T08:46:16.974691+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -3911,7 +4215,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Bend/Fort Rock Ranger District",
       "purpose": "Forest products",
-      "scraped_at": "2026-12-10T06:56:51.498515+00:00",
+      "scraped_at": "2026-12-11T08:46:16.974746+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -3949,7 +4253,7 @@
       "status": "In Progress",
       "unit": "Bend/Fort Rock Ranger District",
       "purpose": "Special use management",
-      "scraped_at": "2026-12-10T06:56:51.498600+00:00",
+      "scraped_at": "2026-12-11T08:46:16.974790+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -3987,7 +4291,7 @@
       "status": "Pre NEPA",
       "unit": "Crescent Ranger District",
       "purpose": "Forest products|Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-10T06:56:51.498669+00:00",
+      "scraped_at": "2026-12-11T08:46:16.974829+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -4025,7 +4329,7 @@
       "status": "Pre NEPA",
       "unit": "Sisters Ranger District",
       "purpose": "Forest products|Fuels management",
-      "scraped_at": "2026-12-10T06:56:51.498737+00:00",
+      "scraped_at": "2026-12-11T08:46:16.974873+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -4063,7 +4367,7 @@
       "status": "Pre NEPA",
       "unit": "Sisters Ranger District",
       "purpose": "Forest products|Fuels management|Recreation management|Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-10T06:56:51.498806+00:00",
+      "scraped_at": "2026-12-11T08:46:16.974911+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -4101,7 +4405,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Sisters Ranger District",
       "purpose": "Vegetation management (other than forest products)|Watershed management|Wildlife, fish, rare plants",
-      "scraped_at": "2026-12-10T06:56:51.498874+00:00",
+      "scraped_at": "2026-12-11T08:46:16.974951+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -4139,7 +4443,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Hood River Ranger District",
       "purpose": "Recreation management|Special use management",
-      "scraped_at": "2026-12-08T04:46:07.314208+00:00",
+      "scraped_at": "2026-12-11T08:59:51.771746+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -4177,7 +4481,7 @@
       "status": "Pre NEPA",
       "unit": "Clackamas River Ranger District",
       "purpose": "Forest products|Fuels management|Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-08T04:46:07.314269+00:00",
+      "scraped_at": "2026-12-11T08:59:51.771809+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -4215,10 +4519,32 @@
       "status": "Finding/Decision Complete",
       "unit": "Clackamas River Ranger District",
       "purpose": "Forest products|Fuels management|Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-08T04:46:07.314313+00:00",
-      "milestones": [],
+      "scraped_at": "2026-12-11T08:59:51.771852+00:00",
+      "milestones": [
+        {
+          "milestone": "NEPA Start Date",
+          "date": "4/6/2026",
+          "estimated": false
+        },
+        {
+          "milestone": "Finding/Decision Date",
+          "date": "6/24/2026",
+          "estimated": false
+        }
+      ],
+      "analysis_type": "Categorical Exclusion",
+      "ce_citation": "USDA-36d-USFS; USDA-37d-USFS",
+      "location_summary": "Approximately 240 acres of wind-damaged areas along National Forest System (NFS) roads 46, 4640, and 5710, are proposed for treatment as illustrated on the treatment units maps.",
+      "accepting_comments": false,
+      "comment_deadline": "",
       "first_seen": "2026-06-26",
-      "most_recent_activity": []
+      "most_recent_activity": [
+        {
+          "milestone": "Finding/Decision Date",
+          "date": "6/24/2026",
+          "estimated": false
+        }
+      ]
     },
     {
       "forest_name": "Mt. Hood National Forest",
@@ -4231,10 +4557,32 @@
       "status": "Finding/Decision Complete",
       "unit": "Clackamas River Ranger District",
       "purpose": "Forest products|Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-08T04:46:07.314354+00:00",
-      "milestones": [],
+      "scraped_at": "2026-12-11T08:59:51.771893+00:00",
+      "milestones": [
+        {
+          "milestone": "NEPA Start Date",
+          "date": "2/27/2026",
+          "estimated": false
+        },
+        {
+          "milestone": "Finding/Decision Date",
+          "date": "11/3/2026",
+          "estimated": false
+        }
+      ],
+      "analysis_type": "Categorical Exclusion",
+      "ce_citation": "TVA 31 (18 CFR Appendix A to Subpart C of Part 1318(31))",
+      "location_summary": "On the Clackamas River Ranger District along portions of National Forest System roads 4210 and 4660390.",
+      "accepting_comments": false,
+      "comment_deadline": "",
       "first_seen": "2026-11-03",
-      "most_recent_activity": []
+      "most_recent_activity": [
+        {
+          "milestone": "Finding/Decision Date",
+          "date": "11/3/2026",
+          "estimated": false
+        }
+      ]
     },
     {
       "forest_name": "Mt. Hood National Forest",
@@ -4247,7 +4595,7 @@
       "status": "Pre NEPA",
       "unit": "Mt. Hood National Forest",
       "purpose": "Special use management",
-      "scraped_at": "2026-12-08T04:46:07.314395+00:00",
+      "scraped_at": "2026-12-11T08:59:51.771932+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -4285,7 +4633,7 @@
       "status": "Pre NEPA",
       "unit": "Barlow Ranger District",
       "purpose": "Forest products|Fuels management|Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-08T04:46:07.314437+00:00",
+      "scraped_at": "2026-12-11T08:59:51.771974+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -4323,7 +4671,7 @@
       "status": "Pre NEPA",
       "unit": "Mt. Hood National Forest",
       "purpose": "Land management planning",
-      "scraped_at": "2026-12-08T04:46:07.314527+00:00",
+      "scraped_at": "2026-12-11T08:59:51.772016+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -4361,7 +4709,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Mt. Hood National Forest",
       "purpose": "Special area management",
-      "scraped_at": "2026-12-08T04:46:07.314567+00:00",
+      "scraped_at": "2026-12-11T08:59:51.772057+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -4399,7 +4747,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Mt. Hood National Forest",
       "purpose": "Special use management",
-      "scraped_at": "2026-12-08T04:46:07.314607+00:00",
+      "scraped_at": "2026-12-11T08:59:51.772096+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -4437,7 +4785,7 @@
       "status": "Pre NEPA",
       "unit": "Mt. Hood National Forest",
       "purpose": "Special use management",
-      "scraped_at": "2026-12-08T04:46:07.314646+00:00",
+      "scraped_at": "2026-12-11T08:59:51.772137+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -4475,7 +4823,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Mt. Hood National Forest",
       "purpose": "Recreation management|Special use management|Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-08T04:46:07.314685+00:00",
+      "scraped_at": "2026-12-11T08:59:51.772177+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -4513,7 +4861,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Clackamas River Ranger District",
       "purpose": "Forest products|Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-08T04:46:07.314727+00:00",
+      "scraped_at": "2026-12-11T08:59:51.772215+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -4551,7 +4899,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Zigzag Ranger District",
       "purpose": "Forest products|Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-08T04:46:07.314766+00:00",
+      "scraped_at": "2026-12-11T08:59:51.772251+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -4589,7 +4937,7 @@
       "status": "Pre NEPA",
       "unit": "Mt. Hood National Forest",
       "purpose": "Forest products|Fuels management|Regulations, directives, orders|Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-08T04:46:07.314803+00:00",
+      "scraped_at": "2026-12-11T08:59:51.772289+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -4855,7 +5203,7 @@
       "status": "Pre NEPA",
       "unit": "McKenzie River Ranger District",
       "purpose": "",
-      "scraped_at": "2026-12-10T07:16:55.955776+00:00",
+      "scraped_at": "2026-12-11T09:20:04.478756+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -4893,7 +5241,7 @@
       "status": "Pre NEPA",
       "unit": "McKenzie River Ranger District",
       "purpose": "Forest products",
-      "scraped_at": "2026-12-10T07:16:55.955867+00:00",
+      "scraped_at": "2026-12-11T09:20:04.478820+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -4931,7 +5279,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Sweet Home Ranger District",
       "purpose": "Forest products|Fuels management",
-      "scraped_at": "2026-12-10T07:16:55.955935+00:00",
+      "scraped_at": "2026-12-11T09:20:04.478864+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -4969,7 +5317,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Middle Fork Ranger District",
       "purpose": "Forest products|Fuels management",
-      "scraped_at": "2026-12-10T07:16:55.956003+00:00",
+      "scraped_at": "2026-12-11T09:20:04.478905+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -5007,7 +5355,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Willamette National Forest",
       "purpose": "Forest products|Vegetation management (other than forest products)|Watershed management",
-      "scraped_at": "2026-12-10T07:16:55.956069+00:00",
+      "scraped_at": "2026-12-11T09:20:04.478945+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -5045,7 +5393,7 @@
       "status": "Pre NEPA",
       "unit": "Middle Fork Ranger District",
       "purpose": "Forest products",
-      "scraped_at": "2026-12-10T07:16:55.956134+00:00",
+      "scraped_at": "2026-12-11T09:20:04.478986+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -5083,7 +5431,7 @@
       "status": "Finding/Decision Complete",
       "unit": "McKenzie River Ranger District",
       "purpose": "Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-10T07:16:55.956199+00:00",
+      "scraped_at": "2026-12-11T09:20:04.479024+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -5121,7 +5469,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Sweet Home Ranger District",
       "purpose": "Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-10T07:16:55.956264+00:00",
+      "scraped_at": "2026-12-11T09:20:04.479080+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -5159,7 +5507,7 @@
       "status": "Pre NEPA",
       "unit": "Detroit Ranger District",
       "purpose": "Forest products|Land management planning|Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-10T07:16:55.956331+00:00",
+      "scraped_at": "2026-12-11T09:20:04.479124+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -5197,7 +5545,7 @@
       "status": "Pre NEPA",
       "unit": "Sweet Home Ranger District",
       "purpose": "Forest products",
-      "scraped_at": "2026-12-10T07:16:55.956395+00:00",
+      "scraped_at": "2026-12-11T09:20:04.479164+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -5235,7 +5583,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Sweet Home Ranger District",
       "purpose": "Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-10T07:16:55.956458+00:00",
+      "scraped_at": "2026-12-11T09:20:04.479205+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -5273,7 +5621,7 @@
       "status": "Pre NEPA",
       "unit": "Detroit Ranger District",
       "purpose": "Fuels management",
-      "scraped_at": "2026-12-10T07:16:55.956523+00:00",
+      "scraped_at": "2026-12-11T09:20:04.479247+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -5311,7 +5659,7 @@
       "status": "Finding/Decision Complete",
       "unit": "McKenzie River Ranger District",
       "purpose": "Forest products",
-      "scraped_at": "2026-12-10T07:16:55.956606+00:00",
+      "scraped_at": "2026-12-11T09:20:04.479288+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -5349,7 +5697,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Middle Fork Ranger District",
       "purpose": "Forest products|Watershed management",
-      "scraped_at": "2026-12-10T07:16:55.956673+00:00",
+      "scraped_at": "2026-12-11T09:20:04.479325+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -5387,7 +5735,7 @@
       "status": "Finding/Decision Complete",
       "unit": "McKenzie River Ranger District",
       "purpose": "Land management planning|Road management",
-      "scraped_at": "2026-12-10T07:16:55.956737+00:00",
+      "scraped_at": "2026-12-11T09:20:04.479362+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -5425,7 +5773,7 @@
       "status": "Finding/Decision Complete",
       "unit": "McKenzie River Ranger District",
       "purpose": "Forest products|Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-10T07:16:55.956803+00:00",
+      "scraped_at": "2026-12-11T09:20:04.479399+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -5463,7 +5811,7 @@
       "status": "Pre NEPA",
       "unit": "Willamette National Forest",
       "purpose": "Special use management",
-      "scraped_at": "2026-12-10T07:16:55.956885+00:00",
+      "scraped_at": "2026-12-11T09:20:04.479450+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -6299,7 +6647,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Goosenest Ranger District",
       "purpose": "Special use management",
-      "scraped_at": "2026-12-10T08:05:00.409153+00:00",
+      "scraped_at": "2026-12-11T09:56:29.051099+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -6337,7 +6685,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Goosenest Ranger District",
       "purpose": "Special use management",
-      "scraped_at": "2026-12-10T08:05:00.409240+00:00",
+      "scraped_at": "2026-12-11T09:56:29.051163+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -6375,7 +6723,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Scott River Ranger District",
       "purpose": "Special use management",
-      "scraped_at": "2026-12-10T08:05:00.409309+00:00",
+      "scraped_at": "2026-12-11T09:56:29.051208+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -6413,7 +6761,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Salmon River Ranger District",
       "purpose": "Special use management",
-      "scraped_at": "2026-12-10T08:05:00.409377+00:00",
+      "scraped_at": "2026-12-11T09:56:29.051250+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -6451,7 +6799,7 @@
       "status": "Pre NEPA",
       "unit": "Salmon River Ranger District",
       "purpose": "Minerals and geology",
-      "scraped_at": "2026-12-10T08:05:00.409444+00:00",
+      "scraped_at": "2026-12-11T09:56:29.051290+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -6489,7 +6837,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Klamath National Forest",
       "purpose": "Fuels management",
-      "scraped_at": "2026-12-10T08:05:00.409511+00:00",
+      "scraped_at": "2026-12-11T09:56:29.051330+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -6527,7 +6875,7 @@
       "status": "Pre NEPA",
       "unit": "Oak Knoll Ranger District",
       "purpose": "Fuels management|Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-10T08:05:00.409599+00:00",
+      "scraped_at": "2026-12-11T09:56:29.051371+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -6565,7 +6913,7 @@
       "status": "Pre NEPA",
       "unit": "Klamath National Forest",
       "purpose": "Forest products|Fuels management",
-      "scraped_at": "2026-12-10T08:05:00.409676+00:00",
+      "scraped_at": "2026-12-11T09:56:29.051412+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -6603,7 +6951,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Salmon River Ranger District",
       "purpose": "Watershed management|Wildlife, fish, rare plants",
-      "scraped_at": "2026-12-10T08:05:00.409746+00:00",
+      "scraped_at": "2026-12-11T09:56:29.051451+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -6641,7 +6989,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Eagle Lake Ranger District",
       "purpose": "Grazing management|Vegetation management (other than forest products)|Watershed management|Wildlife, fish, rare plants",
-      "scraped_at": "2026-12-10T08:16:35.435689+00:00",
+      "scraped_at": "2026-12-11T10:07:56.867942+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -6679,7 +7027,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Lassen National Forest",
       "purpose": "Fuels management|Vegetation management (other than forest products)|Watershed management|Wildlife, fish, rare plants",
-      "scraped_at": "2026-12-10T08:16:35.435781+00:00",
+      "scraped_at": "2026-12-11T10:07:56.868003+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -6717,7 +7065,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Lassen National Forest",
       "purpose": "Forest products|Fuels management|Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-10T08:16:35.435852+00:00",
+      "scraped_at": "2026-12-11T10:07:56.868045+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -6740,82 +7088,6 @@
         {
           "milestone": "Finding/Decision Date",
           "date": "11/17/2026",
-          "estimated": false
-        }
-      ]
-    },
-    {
-      "forest_name": "Lassen & Modoc National Forests",
-      "forest_code": "lassen-modoc",
-      "region": "R05",
-      "state": "CA",
-      "project_name": "Bear Soup Forest Health Project",
-      "project_url": "https://www.fs.usda.gov/r05/modoc/projects/293813",
-      "description": "Thinning, fuels treatments, reforestation, aspen enhancement, wet meadow restoration, fuel breaks, plantation maintenance, wildlife habitat improvement, and whitebark pine restoration.",
-      "status": "Finding/Decision Complete",
-      "unit": "Warner Mountain Ranger District",
-      "purpose": "Forest products|Fuels management|Vegetation management (other than forest products)|Watershed management",
-      "scraped_at": "2026-12-10T08:16:35.545985+00:00",
-      "milestones": [
-        {
-          "milestone": "NEPA Start Date",
-          "date": "7/3/2025",
-          "estimated": false
-        },
-        {
-          "milestone": "Finding/Decision Date",
-          "date": "7/2/2026",
-          "estimated": false
-        }
-      ],
-      "analysis_type": "Environmental Assessment",
-      "ce_citation": "",
-      "location_summary": "The 11,920 acre project area is located on the west slope of the southern Warner Mountains, east of US Highway 395, south of CA Highway 299, east of Likely, north of Jess Valley, and south of Payne Peak, around Bear Flat and Soup Springs. The project area is encompassed by the Wildland-Urban Interface (WUI) delineated in the 2022 Modoc Community Wildfire Protection Plan (Modoc CWPP).",
-      "accepting_comments": false,
-      "comment_deadline": "",
-      "first_seen": "2026-09-06",
-      "most_recent_activity": [
-        {
-          "milestone": "Finding/Decision Date",
-          "date": "7/2/2026",
-          "estimated": false
-        }
-      ]
-    },
-    {
-      "forest_name": "Lassen & Modoc National Forests",
-      "forest_code": "lassen-modoc",
-      "region": "R05",
-      "state": "CA",
-      "project_name": "Cal-Ore Telephone Company ReConnect 4 Fiber Optic Cable Installation",
-      "project_url": "https://www.fs.usda.gov/r05/modoc/projects/434189",
-      "description": "Cal-Ore Telephone Company is proposing additional buried fiber optic cable to upgrade existing facilities in Siskiyou and Modoc Counties. The overall project is 140 miles with approximately 15.5 miles on National Forest System Lands in the Modoc National Forest along CA-139 and Tionesta Roads.",
-      "status": "Pre NEPA",
-      "unit": "Doublehead Ranger District",
-      "purpose": "Special use management",
-      "scraped_at": "2026-12-10T08:16:35.546074+00:00",
-      "milestones": [
-        {
-          "milestone": "NEPA Start Date",
-          "date": "7/1/2025",
-          "estimated": false
-        },
-        {
-          "milestone": "Finding/Decision Date",
-          "date": "",
-          "estimated": false
-        }
-      ],
-      "analysis_type": "Categorical Exclusion",
-      "ce_citation": "NTIA C(8)",
-      "location_summary": "Thirteen miles southeast from Tulelake, California within CA-139 right-of-way to Meares, California and on Tionesta Road from CA-139 to Tionesta, California. T46N R6E secs 20, 29, 32; T45N R6E secs 5, 8, 28, 32, 34; T44N R6E secs 3, 10, 11, 14-17, 19, 20, 23-25, 36; T44N R7E sec 31, Mount Diablo Meridian.",
-      "accepting_comments": false,
-      "comment_deadline": "",
-      "first_seen": "2026-10-09",
-      "most_recent_activity": [
-        {
-          "milestone": "Finding/Decision Date",
-          "date": "",
           "estimated": false
         }
       ]
@@ -6945,7 +7217,7 @@
       "status": "Finding/Decision Complete",
       "unit": "American River Ranger District",
       "purpose": "Facility management|Minerals and geology",
-      "scraped_at": "2026-12-10T08:28:09.052035+00:00",
+      "scraped_at": "2026-12-11T10:18:55.020773+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -6983,7 +7255,7 @@
       "status": "Pre NEPA",
       "unit": "Truckee Ranger District",
       "purpose": "Special use management",
-      "scraped_at": "2026-12-10T08:28:09.052123+00:00",
+      "scraped_at": "2026-12-11T10:18:55.020833+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -7021,7 +7293,7 @@
       "status": "Pre NEPA",
       "unit": "Yuba River Ranger District",
       "purpose": "Fuels management|Recreation management|Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-10T08:28:09.052194+00:00",
+      "scraped_at": "2026-12-11T10:18:55.020877+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -7059,7 +7331,7 @@
       "status": "Pre NEPA",
       "unit": "Truckee Ranger District",
       "purpose": "Forest products|Fuels management|Vegetation management (other than forest products)|Watershed management",
-      "scraped_at": "2026-12-10T08:28:09.052263+00:00",
+      "scraped_at": "2026-12-11T10:18:55.020920+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -7097,7 +7369,7 @@
       "status": "Pre NEPA",
       "unit": "American River Ranger District",
       "purpose": "Fuels management|Road management|Special area management|Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-10T08:28:09.052331+00:00",
+      "scraped_at": "2026-12-11T10:18:55.020960+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -7135,7 +7407,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Yuba River Ranger District",
       "purpose": "Fuels management",
-      "scraped_at": "2026-12-10T08:28:09.052400+00:00",
+      "scraped_at": "2026-12-11T10:18:55.021001+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -7173,7 +7445,7 @@
       "status": "Pre NEPA",
       "unit": "Yuba River Ranger District",
       "purpose": "Forest products|Fuels management|Land management planning|Road management|Vegetation management (other than forest products)|Watershed management",
-      "scraped_at": "2026-12-10T08:28:09.052474+00:00",
+      "scraped_at": "2026-12-11T10:18:55.021043+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -7211,7 +7483,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Yuba River Ranger District",
       "purpose": "Special use management",
-      "scraped_at": "2026-12-10T08:28:09.052539+00:00",
+      "scraped_at": "2026-12-11T10:18:55.021083+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -7249,7 +7521,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Yuba River Ranger District",
       "purpose": "Special use management",
-      "scraped_at": "2026-12-10T08:28:09.052634+00:00",
+      "scraped_at": "2026-12-11T10:18:55.021121+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -7287,7 +7559,7 @@
       "status": "Pre NEPA",
       "unit": "American River Ranger District",
       "purpose": "Forest products|Fuels management|Recreation management|Road management|Vegetation management (other than forest products)|Watershed management",
-      "scraped_at": "2026-12-10T08:28:09.052706+00:00",
+      "scraped_at": "2026-12-11T10:18:55.021161+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -7325,7 +7597,7 @@
       "status": "In Progress",
       "unit": "American River Ranger District",
       "purpose": "Recreation management|Road management",
-      "scraped_at": "2026-12-10T08:28:09.052772+00:00",
+      "scraped_at": "2026-12-11T10:18:55.021201+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -7363,7 +7635,7 @@
       "status": "Finding/Decision Complete",
       "unit": "American River Ranger District",
       "purpose": "Minerals and geology",
-      "scraped_at": "2026-12-10T08:28:09.052837+00:00",
+      "scraped_at": "2026-12-11T10:18:55.021240+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -7401,7 +7673,7 @@
       "status": "Pre NEPA",
       "unit": "American River Ranger District",
       "purpose": "Recreation management|Special use management",
-      "scraped_at": "2026-12-10T08:28:09.052902+00:00",
+      "scraped_at": "2026-12-11T10:18:55.021277+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -7439,7 +7711,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Tahoe National Forest",
       "purpose": "Recreation management",
-      "scraped_at": "2026-12-10T08:28:09.052966+00:00",
+      "scraped_at": "2026-12-11T10:18:55.021315+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -7462,103 +7734,6 @@
         {
           "milestone": "Finding/Decision Date",
           "date": "9/23/2026",
-          "estimated": false
-        }
-      ]
-    },
-    {
-      "forest_name": "Tahoe & Eldorado National Forests",
-      "forest_code": "tahoe-eldorado",
-      "region": "R05",
-      "state": "CA",
-      "project_name": "Caldor Fire Restoration Project & Herbicide Use",
-      "project_url": "https://www.fs.usda.gov/r05/eldorado/projects/caldor-fire-restoration-project-herbicide-use",
-      "description": "Due to hazardous and rapidly deteriorating post-fire conditions, the Caldor Fire Restoration Project received an Emergency Action Determination that allows an estimated 42,431 acres may be treated with herbicides and other treatments to support reforestation and hazardous fuels mitigation in fuel breaks.",
-      "status": "",
-      "unit": "",
-      "purpose": "",
-      "scraped_at": "2026-12-10T08:29:14.427186+00:00",
-      "milestones": [],
-      "analysis_type": "",
-      "ce_citation": "",
-      "location_summary": "",
-      "accepting_comments": false,
-      "comment_deadline": "",
-      "first_seen": "2026-09-06",
-      "most_recent_activity": []
-    },
-    {
-      "forest_name": "Tahoe & Eldorado National Forests",
-      "forest_code": "tahoe-eldorado",
-      "region": "R05",
-      "state": "CA",
-      "project_name": "Eldorado National Forest Over Snow Vehicle Use Designation",
-      "project_url": "https://www.fs.usda.gov/r05/eldorado/projects/299279",
-      "description": "Proposal to designate over-snow vehicle (OSV) areas and trails for public OSV use, consistent with Subpart C of the Travel Management Regulations, and identify OSV trails where grooming will occur.  PALS # 46034.",
-      "status": "Pre NEPA",
-      "unit": "Eldorado National Forest",
-      "purpose": "Recreation management",
-      "scraped_at": "2026-12-10T08:29:14.427291+00:00",
-      "milestones": [
-        {
-          "milestone": "NEPA Start Date",
-          "date": "2/27/2015",
-          "estimated": false
-        },
-        {
-          "milestone": "Finding/Decision Date",
-          "date": "",
-          "estimated": false
-        }
-      ],
-      "analysis_type": "Environmental Impact Statement",
-      "ce_citation": "",
-      "location_summary": "Approximately 337,000 acres of National Forest System lands within the Eldorado National Forest would be designated for public cross-country OSV use.",
-      "accepting_comments": false,
-      "comment_deadline": "",
-      "first_seen": "2026-09-06",
-      "most_recent_activity": [
-        {
-          "milestone": "Finding/Decision Date",
-          "date": "",
-          "estimated": false
-        }
-      ]
-    },
-    {
-      "forest_name": "Tahoe & Eldorado National Forests",
-      "forest_code": "tahoe-eldorado",
-      "region": "R05",
-      "state": "CA",
-      "project_name": "Long Canyon Watershed Protection",
-      "project_url": "https://www.fs.usda.gov/r05/eldorado/projects/291548",
-      "description": "Eldorado NF with PCWA propose a landscape project in the MF American River watershed headwaters for long-term forest health, resilience, & sustainability; to protect natural & cultural resources; & to protect utility infrastructure. https://usfs-public.box.com/s/m4u1mz1bk4a19yhr6winapo3t4x27v5m",
-      "status": "Pre NEPA",
-      "unit": "Georgetown Ranger District",
-      "purpose": "Vegetation management (other than forest products)|Watershed management|Wildlife, fish, rare plants",
-      "scraped_at": "2026-12-10T08:29:14.427358+00:00",
-      "milestones": [
-        {
-          "milestone": "NEPA Start Date",
-          "date": "8/3/2026",
-          "estimated": false
-        },
-        {
-          "milestone": "Finding/Decision Date",
-          "date": "",
-          "estimated": false
-        }
-      ],
-      "analysis_type": "Environmental Assessment",
-      "ce_citation": "",
-      "location_summary": "Long Canyon watershed, headwaters of the Middle Fork American River",
-      "accepting_comments": false,
-      "comment_deadline": "",
-      "first_seen": "2026-09-06",
-      "most_recent_activity": [
-        {
-          "milestone": "Finding/Decision Date",
-          "date": "",
           "estimated": false
         }
       ]
@@ -7840,7 +8015,7 @@
       "status": "In Progress",
       "unit": "BASS LAKE RANGER DISTRICT",
       "purpose": "Watershed management|Wildlife, fish, rare plants",
-      "scraped_at": "2026-12-10T08:56:41.400533+00:00",
+      "scraped_at": "2026-12-11T10:41:14.827574+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -7878,7 +8053,7 @@
       "status": "Pre NEPA",
       "unit": "High Sierra Ranger District",
       "purpose": "Forest products|Fuels management|Vegetation management (other than forest products)|Wildlife, fish, rare plants",
-      "scraped_at": "2026-12-10T08:56:41.400637+00:00",
+      "scraped_at": "2026-12-11T10:41:14.827634+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -7916,7 +8091,7 @@
       "status": "Pre NEPA",
       "unit": "Sierra National Forest",
       "purpose": "",
-      "scraped_at": "2026-12-10T08:56:41.400707+00:00",
+      "scraped_at": "2026-12-11T10:41:14.827678+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -7954,7 +8129,7 @@
       "status": "Finding/Decision Complete",
       "unit": "HIGH SIERRA RANGER DISTRICT",
       "purpose": "Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-10T08:56:41.400775+00:00",
+      "scraped_at": "2026-12-11T10:41:14.827736+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -7992,7 +8167,7 @@
       "status": "Finding/Decision Complete",
       "unit": "HIGH SIERRA RANGER DISTRICT",
       "purpose": "Forest products|Fuels management|Research and development|Vegetation management (other than forest products)|Watershed management",
-      "scraped_at": "2026-12-10T08:56:41.400889+00:00",
+      "scraped_at": "2026-12-11T10:41:14.827780+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -8030,7 +8205,7 @@
       "status": "Pre NEPA",
       "unit": "BASS LAKE RANGER DISTRICT",
       "purpose": "Special use management",
-      "scraped_at": "2026-12-10T08:56:41.400962+00:00",
+      "scraped_at": "2026-12-11T10:41:14.827822+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -8068,7 +8243,7 @@
       "status": "Pre NEPA",
       "unit": "HIGH SIERRA RANGER DISTRICT",
       "purpose": "Road management",
-      "scraped_at": "2026-12-10T08:56:41.401030+00:00",
+      "scraped_at": "2026-12-11T10:41:14.827863+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -8106,7 +8281,7 @@
       "status": "Pre NEPA",
       "unit": "Sierra National Forest",
       "purpose": "Grazing management",
-      "scraped_at": "2026-12-10T08:56:41.401096+00:00",
+      "scraped_at": "2026-12-11T10:41:14.827903+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -8144,7 +8319,7 @@
       "status": "Pre NEPA",
       "unit": "Bass Lake Ranger District",
       "purpose": "Forest products|Fuels management|Watershed management",
-      "scraped_at": "2026-12-10T08:56:41.401161+00:00",
+      "scraped_at": "2026-12-11T10:41:14.827942+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -8182,7 +8357,7 @@
       "status": "Pre NEPA",
       "unit": "BASS LAKE RANGER DISTRICT",
       "purpose": "Grazing management",
-      "scraped_at": "2026-12-10T08:56:41.401227+00:00",
+      "scraped_at": "2026-12-11T10:41:14.827982+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -8220,7 +8395,7 @@
       "status": "Pre NEPA",
       "unit": "BASS LAKE RANGER DISTRICT",
       "purpose": "Forest products|Vegetation management (other than forest products)|Watershed management|Wildlife, fish, rare plants",
-      "scraped_at": "2026-12-10T08:56:41.401294+00:00",
+      "scraped_at": "2026-12-11T10:41:14.828021+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -8258,7 +8433,7 @@
       "status": "Pre NEPA",
       "unit": "Inyo National Forest",
       "purpose": "Minerals and geology",
-      "scraped_at": "2026-12-10T09:11:31.793733+00:00",
+      "scraped_at": "2026-12-11T10:54:50.559327+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -8296,7 +8471,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Western Divide Ranger District",
       "purpose": "Fuels management|Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-10T09:13:42.357237+00:00",
+      "scraped_at": "2026-12-11T10:54:50.660174+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -8334,7 +8509,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Western Divide Ranger District",
       "purpose": "Fuels management|Road management|Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-10T09:13:42.357324+00:00",
+      "scraped_at": "2026-12-11T10:54:50.660231+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -8372,7 +8547,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Western Divide Ranger District",
       "purpose": "Fuels management|Road management|Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-10T09:13:42.357395+00:00",
+      "scraped_at": "2026-12-11T10:54:50.660271+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -8410,7 +8585,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Western Divide Ranger District",
       "purpose": "Watershed management",
-      "scraped_at": "2026-12-10T09:13:42.357465+00:00",
+      "scraped_at": "2026-12-11T10:54:50.660309+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -8448,7 +8623,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Western Divide Ranger District",
       "purpose": "Facility management",
-      "scraped_at": "2026-12-10T09:13:42.357532+00:00",
+      "scraped_at": "2026-12-11T10:54:50.660351+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -8486,7 +8661,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Sequoia National Forest",
       "purpose": "Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-10T09:13:42.357636+00:00",
+      "scraped_at": "2026-12-11T10:54:50.660402+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -8524,7 +8699,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Santa Lucia Ranger District",
       "purpose": "Recreation management",
-      "scraped_at": "2026-12-08T06:49:04.868592+00:00",
+      "scraped_at": "2026-12-11T11:04:00.795150+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -8562,7 +8737,7 @@
       "status": "Pre NEPA",
       "unit": "Los Padres National Forest",
       "purpose": "Land management planning",
-      "scraped_at": "2026-12-08T06:49:04.868654+00:00",
+      "scraped_at": "2026-12-11T11:04:00.795214+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -8600,7 +8775,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Santa Barbara Ranger District",
       "purpose": "Forest products|Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-08T06:49:04.868699+00:00",
+      "scraped_at": "2026-12-11T11:04:00.795256+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -8638,7 +8813,7 @@
       "status": "Pre NEPA",
       "unit": "Santa Barbara Ranger District",
       "purpose": "Facility management",
-      "scraped_at": "2026-12-08T06:49:04.868751+00:00",
+      "scraped_at": "2026-12-11T11:04:00.795298+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -8676,7 +8851,7 @@
       "status": "Pre NEPA",
       "unit": "Los Padres National Forest",
       "purpose": "Forest products|Fuels management|Vegetation management (other than forest products)",
-      "scraped_at": "2026-12-08T06:49:04.868807+00:00",
+      "scraped_at": "2026-12-11T11:04:00.795337+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -8714,10 +8889,32 @@
       "status": "Pre NEPA",
       "unit": "Los Padres National Forest",
       "purpose": "Fuels management|Vegetation management (other than forest products)|Watershed management|Wildlife, fish, rare plants",
-      "scraped_at": "2026-12-08T06:49:04.868855+00:00",
-      "milestones": [],
+      "scraped_at": "2026-12-11T11:04:00.795378+00:00",
+      "milestones": [
+        {
+          "milestone": "NEPA Start Date",
+          "date": "7/29/2022",
+          "estimated": false
+        },
+        {
+          "milestone": "Finding/Decision Date",
+          "date": "",
+          "estimated": false
+        }
+      ],
+      "analysis_type": "Environmental Assessment",
+      "ce_citation": "",
+      "location_summary": "Los Padres National Forest",
+      "accepting_comments": false,
+      "comment_deadline": "",
       "first_seen": "2026-05-28",
-      "most_recent_activity": []
+      "most_recent_activity": [
+        {
+          "milestone": "Finding/Decision Date",
+          "date": "",
+          "estimated": false
+        }
+      ]
     },
     {
       "forest_name": "Southern CA National Forests",
@@ -8730,7 +8927,7 @@
       "status": "Pre NEPA",
       "unit": "Descanso Ranger District",
       "purpose": "Fuels management|Watershed management|Wildlife, fish, rare plants",
-      "scraped_at": "2026-12-10T09:29:20.672646+00:00",
+      "scraped_at": "2026-12-11T11:10:55.999570+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -8768,7 +8965,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Trabuco Ranger District",
       "purpose": "Road management|Watershed management",
-      "scraped_at": "2026-12-10T09:29:20.672732+00:00",
+      "scraped_at": "2026-12-11T11:10:55.999629+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -8791,6 +8988,44 @@
         {
           "milestone": "Finding/Decision Date",
           "date": "10/20/2026",
+          "estimated": false
+        }
+      ]
+    },
+    {
+      "forest_name": "Southern CA National Forests",
+      "forest_code": "socal",
+      "region": "R05",
+      "state": "CA",
+      "project_name": "Big Bear Mountain Resort Master Development Plan Projects",
+      "project_url": "https://www.fs.usda.gov/r05/johnwayne/projects/283463",
+      "description": "Expand and connect Bear Mountain and Snow Summit SUP boundaries; grade trails and terminals; tree clearing; install two lifts, ski trails, beginner pod and connector, snowmaking lines and pond, summer activities, road, and ski bridge.",
+      "status": "Finding/Decision Complete",
+      "unit": "Mountaintop Ranger District",
+      "purpose": "Recreation management|Special use management",
+      "scraped_at": "2026-12-11T11:10:56.124662+00:00",
+      "milestones": [
+        {
+          "milestone": "NEPA Start Date",
+          "date": "8/29/2023",
+          "estimated": false
+        },
+        {
+          "milestone": "Finding/Decision Date",
+          "date": "8/5/2026",
+          "estimated": false
+        }
+      ],
+      "analysis_type": "Environmental Assessment",
+      "ce_citation": "",
+      "location_summary": "South of the City of Big Bear Lake",
+      "accepting_comments": false,
+      "comment_deadline": "",
+      "first_seen": "2026-12-11",
+      "most_recent_activity": [
+        {
+          "milestone": "Finding/Decision Date",
+          "date": "8/5/2026",
           "estimated": false
         }
       ]
@@ -9457,7 +9692,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Admiralty National Monument",
       "purpose": "Minerals and geology|Special use management",
-      "scraped_at": "2026-12-10T09:36:26.268434+00:00",
+      "scraped_at": "2026-12-11T11:19:47.744801+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -9495,7 +9730,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Hoonah Ranger District",
       "purpose": "Projects that may affect wilderness (for mailing list contacts)|Regulations, directives, orders|Research and development|Wildlife, fish, rare plants",
-      "scraped_at": "2026-12-10T09:36:26.268520+00:00",
+      "scraped_at": "2026-12-11T11:19:47.744863+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -9533,7 +9768,7 @@
       "status": "Pre NEPA",
       "unit": "Hoonah Ranger District",
       "purpose": "Minerals and geology",
-      "scraped_at": "2026-12-10T09:36:26.268608+00:00",
+      "scraped_at": "2026-12-11T11:19:47.744906+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -9571,7 +9806,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Hoonah Ranger District",
       "purpose": "Forest products",
-      "scraped_at": "2026-12-10T09:36:26.268678+00:00",
+      "scraped_at": "2026-12-11T11:19:47.744949+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -9609,7 +9844,7 @@
       "status": "Pre NEPA",
       "unit": "Sitka Ranger District",
       "purpose": "",
-      "scraped_at": "2026-12-10T09:36:26.268745+00:00",
+      "scraped_at": "2026-12-11T11:19:47.744991+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -9647,7 +9882,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Petersburg Ranger District",
       "purpose": "Projects that may affect wilderness (for mailing list contacts)|Special use management",
-      "scraped_at": "2026-12-10T09:36:26.268814+00:00",
+      "scraped_at": "2026-12-11T11:19:47.745032+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -9685,7 +9920,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Thorne Bay Ranger District",
       "purpose": "Special use management",
-      "scraped_at": "2026-12-10T09:36:26.268881+00:00",
+      "scraped_at": "2026-12-11T11:19:47.745076+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -9723,7 +9958,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Tongass National Forest",
       "purpose": "Special use management",
-      "scraped_at": "2026-12-10T09:36:26.268949+00:00",
+      "scraped_at": "2026-12-11T11:19:47.745118+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -9761,7 +9996,7 @@
       "status": "Pre NEPA",
       "unit": "Sitka Ranger District",
       "purpose": "",
-      "scraped_at": "2026-12-10T09:36:26.269015+00:00",
+      "scraped_at": "2026-12-11T11:19:47.745159+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -9799,7 +10034,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Sitka Ranger District",
       "purpose": "Recreation management",
-      "scraped_at": "2026-12-10T09:36:26.269081+00:00",
+      "scraped_at": "2026-12-11T11:19:47.745201+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -9837,7 +10072,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Ketchikan - Misty Ranger District",
       "purpose": "Road management",
-      "scraped_at": "2026-12-10T09:36:26.269145+00:00",
+      "scraped_at": "2026-12-11T11:19:47.745240+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -9875,7 +10110,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Ketchikan - Misty Ranger District",
       "purpose": "Recreation management",
-      "scraped_at": "2026-12-10T09:36:26.269211+00:00",
+      "scraped_at": "2026-12-11T11:19:47.745277+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -9913,7 +10148,7 @@
       "status": "Finding/Decision Complete",
       "unit": "Ketchikan - Misty Ranger District",
       "purpose": "Forest products|Recreation management|Road management|Wildlife, fish, rare plants",
-      "scraped_at": "2026-12-10T09:36:26.269274+00:00",
+      "scraped_at": "2026-12-11T11:19:47.745315+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -9951,7 +10186,7 @@
       "status": "Pre NEPA",
       "unit": "Craig Ranger District",
       "purpose": "Special use management",
-      "scraped_at": "2026-12-10T09:36:26.269338+00:00",
+      "scraped_at": "2026-12-11T11:19:47.745351+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -9989,7 +10224,7 @@
       "status": "Pre NEPA",
       "unit": "Thorne Bay Ranger District",
       "purpose": "Forest products|Road management",
-      "scraped_at": "2026-12-10T09:36:26.269402+00:00",
+      "scraped_at": "2026-12-11T11:19:47.745387+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
@@ -10027,7 +10262,7 @@
       "status": "Pre NEPA",
       "unit": "Tongass National Forest",
       "purpose": "Land management planning",
-      "scraped_at": "2026-12-10T09:36:26.269467+00:00",
+      "scraped_at": "2026-12-11T11:19:47.745426+00:00",
       "milestones": [
         {
           "milestone": "NEPA Start Date",
