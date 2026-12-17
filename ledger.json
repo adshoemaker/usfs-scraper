@@ -55,6 +55,14 @@
     "name": "Elk Mountain Exploration Project",
     "status": "Pre NEPA"
   },
+  "https://www.fs.usda.gov/r01/idahopanhandle/projects/466974": {
+    "analysis_type": "Categorical Exclusion",
+    "first_seen": "2026-12-17",
+    "forest_code": "nezperce-ipnf",
+    "forest_name": "Nez Perce-CW & Idaho Panhandle",
+    "name": "Toboggan Exploration Project",
+    "status": "Pre NEPA"
+  },
   "https://www.fs.usda.gov/r01/idahopanhandle/projects/60853": {
     "analysis_type": "Environmental Assessment",
     "first_seen": "2026-09-07",
@@ -1586,6 +1594,14 @@
     "forest_name": "Klamath National Forest",
     "name": "Cecilville Fire & Hose Company DBA Salmon River Volunteer Fire and Rescue Permit Amendment",
     "status": "Finding/Decision Complete"
+  },
+  "https://www.fs.usda.gov/r05/klamath/projects/394470": {
+    "analysis_type": "Categorical Exclusion",
+    "first_seen": "2026-12-17",
+    "forest_code": "klamath",
+    "forest_name": "Klamath National Forest",
+    "name": "Scott River Lodge Above Ground Powerline Extension",
+    "status": "In Progress"
   },
   "https://www.fs.usda.gov/r05/klamath/projects/429160": {
     "analysis_type": "Categorical Exclusion",
@@ -4358,6 +4374,22 @@
     "name": "MTH Grasshopper Post-Fire Roadside Danger Tree Removal and Area Salvage",
     "status": "Pre NEPA"
   },
+  "https://www.fs.usda.gov/r06/mthood/projects/475819": {
+    "analysis_type": "Categorical Exclusion",
+    "first_seen": "2026-12-17",
+    "forest_code": "mthood",
+    "forest_name": "Mt. Hood National Forest",
+    "name": "MTH Forestwide Post-fire Reforestation",
+    "status": "In Progress"
+  },
+  "https://www.fs.usda.gov/r06/mthood/projects/475830": {
+    "analysis_type": "Categorical Exclusion",
+    "first_seen": "2026-12-17",
+    "forest_code": "mthood",
+    "forest_name": "Mt. Hood National Forest",
+    "name": "MTH Forestwide Post-fire Recreation Site Infrastructure and Trail Repair",
+    "status": "Pre NEPA"
+  },
   "https://www.fs.usda.gov/r06/mthood/projects/62378": {
     "analysis_type": "Decision Memo",
     "first_seen": "2026-05-28",
@@ -5136,7 +5168,7 @@
     "forest_code": "wallowa-whitman",
     "forest_name": "Wallowa-Whitman National Forest",
     "name": "Sufferin' Springs Vegetation Management Project",
-    "status": "Pre NEPA"
+    "status": "Finding/Decision Complete"
   },
   "https://www.fs.usda.gov/r06/wallowa-whitman/projects/303898": {
     "analysis_type": "Environmental Assessment",
