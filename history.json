@@ -34707,11 +34707,11 @@
   },
   {
     "date": "2026-12-17",
-    "total": 263,
+    "total": 267,
     "taking_comments": 0,
     "by_analysis_type": {
       "Environmental Assessment": 86,
-      "Categorical Exclusion": 149,
+      "Categorical Exclusion": 153,
       "Environmental Impact Statement": 15,
       "Unknown": 2,
       "Decision Memo": 11
@@ -34767,11 +34767,11 @@
       },
       "nezperce-ipnf": {
         "name": "Nez Perce-CW & Idaho Panhandle",
-        "total": 7,
+        "total": 8,
         "taking_comments": 0,
         "by_analysis_type": {
           "Environmental Assessment": 6,
-          "Categorical Exclusion": 1
+          "Categorical Exclusion": 2
         }
       },
       "boise-payette": {
@@ -34851,10 +34851,10 @@
       },
       "mthood": {
         "name": "Mt. Hood National Forest",
-        "total": 14,
+        "total": 16,
         "taking_comments": 0,
         "by_analysis_type": {
-          "Categorical Exclusion": 10,
+          "Categorical Exclusion": 12,
           "Environmental Assessment": 2,
           "Environmental Impact Statement": 2
         }
@@ -34913,10 +34913,10 @@
       },
       "klamath": {
         "name": "Klamath National Forest",
-        "total": 9,
+        "total": 10,
         "taking_comments": 0,
         "by_analysis_type": {
-          "Categorical Exclusion": 5,
+          "Categorical Exclusion": 6,
           "Environmental Assessment": 4
         }
       },
