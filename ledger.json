@@ -925,7 +925,7 @@
     "forest_code": "salmon-challis",
     "forest_name": "Salmon-Challis National Forest",
     "name": "Jesse Creek Transmission Line Fuel Break",
-    "status": "Pre NEPA"
+    "status": "Finding/Decision Complete"
   },
   "https://www.fs.usda.gov/r04/salmon-challis/projects/447840": {
     "analysis_type": "Categorical Exclusion",
@@ -1601,7 +1601,7 @@
     "forest_code": "klamath",
     "forest_name": "Klamath National Forest",
     "name": "Scott River Lodge Above Ground Powerline Extension",
-    "status": "In Progress"
+    "status": "Finding/Decision Complete"
   },
   "https://www.fs.usda.gov/r05/klamath/projects/429160": {
     "analysis_type": "Categorical Exclusion",
@@ -3897,7 +3897,7 @@
     "forest_code": "giffordpinchot",
     "forest_name": "Gifford Pinchot National Forest",
     "name": "Review of Wind River Consent to Geothermal Lease Request",
-    "status": "In Progress"
+    "status": "Finding/Decision Complete"
   },
   "https://www.fs.usda.gov/r06/giffordpinchot/projects/305289": {
     "analysis_type": "Environmental Impact Statement",
@@ -4374,21 +4374,29 @@
     "name": "MTH Grasshopper Post-Fire Roadside Danger Tree Removal and Area Salvage",
     "status": "Pre NEPA"
   },
+  "https://www.fs.usda.gov/r06/mthood/projects/475752": {
+    "analysis_type": "Categorical Exclusion",
+    "first_seen": "2026-12-18",
+    "forest_code": "mthood",
+    "forest_name": "Mt. Hood National Forest",
+    "name": "MTH Highway 224 Recreation Redesign (Phase One)",
+    "status": "Finding/Decision Complete"
+  },
   "https://www.fs.usda.gov/r06/mthood/projects/475819": {
     "analysis_type": "Categorical Exclusion",
     "first_seen": "2026-12-17",
     "forest_code": "mthood",
     "forest_name": "Mt. Hood National Forest",
-    "name": "MTH Forestwide Post-fire Reforestation",
-    "status": "In Progress"
+    "name": "Forestwide Post-fire Reforestation",
+    "status": "Finding/Decision Complete"
   },
   "https://www.fs.usda.gov/r06/mthood/projects/475830": {
     "analysis_type": "Categorical Exclusion",
     "first_seen": "2026-12-17",
     "forest_code": "mthood",
     "forest_name": "Mt. Hood National Forest",
-    "name": "MTH Forestwide Post-fire Recreation Site Infrastructure and Trail Repair",
-    "status": "Pre NEPA"
+    "name": "Forestwide Post-fire Recreation Site Infrastructure and Trail Repair",
+    "status": "Finding/Decision Complete"
   },
   "https://www.fs.usda.gov/r06/mthood/projects/62378": {
     "analysis_type": "Decision Memo",
