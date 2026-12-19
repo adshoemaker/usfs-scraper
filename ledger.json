@@ -47,6 +47,14 @@
     "name": "IPNF Forestwide Prescribed Fire",
     "status": "Finding/Decision Complete"
   },
+  "https://www.fs.usda.gov/r01/idahopanhandle/projects/438125": {
+    "analysis_type": "Categorical Exclusion",
+    "first_seen": "2026-12-19",
+    "forest_code": "nezperce-ipnf",
+    "forest_name": "Nez Perce-CW & Idaho Panhandle",
+    "name": "Highway 57 Fuel Break",
+    "status": "Pre NEPA"
+  },
   "https://www.fs.usda.gov/r01/idahopanhandle/projects/466973": {
     "analysis_type": "Categorical Exclusion",
     "first_seen": "2026-12-08",
@@ -1711,6 +1719,14 @@
     "name": "Lassen National Forest Cooperative Roadside Fuelbreaks Project",
     "status": "Finding/Decision Complete"
   },
+  "https://www.fs.usda.gov/r05/lassen/projects/471969": {
+    "analysis_type": "Environmental Assessment",
+    "first_seen": "2026-12-19",
+    "forest_code": "lassen-modoc",
+    "forest_name": "Lassen & Modoc National Forests",
+    "name": "Backbone Project",
+    "status": "Pre NEPA"
+  },
   "https://www.fs.usda.gov/r05/lassen/projects/50770": {
     "analysis_type": "Environmental Assessment",
     "first_seen": "2026-09-08",
@@ -2901,7 +2917,7 @@
     "forest_code": "stanislaus",
     "forest_name": "Stanislaus National Forest",
     "name": "Evergreen Lodge New Well",
-    "status": "Pre NEPA"
+    "status": "Finding/Decision Complete"
   },
   "https://www.fs.usda.gov/r05/stanislaus/projects/475744": {
     "analysis_type": "Categorical Exclusion",
