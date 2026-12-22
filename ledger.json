@@ -37,7 +37,7 @@
     "forest_code": "nezperce-ipnf",
     "forest_name": "Nez Perce-CW & Idaho Panhandle",
     "name": "Chloride Gold",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r01/idahopanhandle/projects/306272": {
     "analysis_type": "Environmental Assessment",
@@ -45,7 +45,7 @@
     "forest_code": "nezperce-ipnf",
     "forest_name": "Nez Perce-CW & Idaho Panhandle",
     "name": "IPNF Forestwide Prescribed Fire",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r01/idahopanhandle/projects/438125": {
     "analysis_type": "Categorical Exclusion",
@@ -53,7 +53,7 @@
     "forest_code": "nezperce-ipnf",
     "forest_name": "Nez Perce-CW & Idaho Panhandle",
     "name": "Highway 57 Fuel Break",
-    "status": "Pre NEPA"
+    "status": "Pre-NEPA"
   },
   "https://www.fs.usda.gov/r01/idahopanhandle/projects/466973": {
     "analysis_type": "Categorical Exclusion",
@@ -61,7 +61,7 @@
     "forest_code": "nezperce-ipnf",
     "forest_name": "Nez Perce-CW & Idaho Panhandle",
     "name": "Elk Mountain Exploration Project",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r01/idahopanhandle/projects/466974": {
     "analysis_type": "Categorical Exclusion",
@@ -69,7 +69,7 @@
     "forest_code": "nezperce-ipnf",
     "forest_name": "Nez Perce-CW & Idaho Panhandle",
     "name": "Toboggan Exploration Project",
-    "status": "Pre NEPA"
+    "status": "In Progress"
   },
   "https://www.fs.usda.gov/r01/idahopanhandle/projects/60853": {
     "analysis_type": "Environmental Assessment",
@@ -109,7 +109,7 @@
     "forest_code": "nezperce-ipnf",
     "forest_name": "Nez Perce-CW & Idaho Panhandle",
     "name": "Feather Creek Landscape Restoration Project",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r01/nezperce-clearwater/projects/328084": {
     "analysis_type": "Environmental Assessment",
@@ -125,7 +125,7 @@
     "forest_code": "nezperce-ipnf",
     "forest_name": "Nez Perce-CW & Idaho Panhandle",
     "name": "Wepah Salvage",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r01/nezperce-clearwater/projects/43661": {
     "analysis_type": "Environmental Impact Statement",
@@ -237,7 +237,7 @@
     "forest_code": "boise-payette",
     "forest_name": "Boise & Payette National Forests",
     "name": "Murray Creek",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r04/boise/projects/2698": {
     "analysis_type": "Environmental Impact Statement",
@@ -261,7 +261,7 @@
     "forest_code": "boise-payette",
     "forest_name": "Boise & Payette National Forests",
     "name": "Antimony Ridge and Golden Gate Exploration Projects",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r04/boise/projects/52904": {
     "analysis_type": "Environmental Impact Statement",
@@ -405,7 +405,7 @@
     "forest_code": "caribou-targhee",
     "forest_name": "Caribou-Targhee National Forests",
     "name": "Upper Camas Creek Water Development",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r04/caribou-targhee/projects/259032": {
     "analysis_type": "Categorical Exclusion",
@@ -477,7 +477,7 @@
     "forest_code": "caribou-targhee",
     "forest_name": "Caribou-Targhee National Forests",
     "name": "Grand Targhee 2018 Master Development Plan Projects",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r04/caribou-targhee/projects/293812": {
     "analysis_type": "Environmental Assessment",
@@ -485,7 +485,7 @@
     "forest_code": "caribou-targhee",
     "forest_name": "Caribou-Targhee National Forests",
     "name": "Island Park Fuels Reduction Project",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r04/caribou-targhee/projects/300564": {
     "analysis_type": "Environmental Assessment",
@@ -501,7 +501,7 @@
     "forest_code": "caribou-targhee",
     "forest_name": "Caribou-Targhee National Forests",
     "name": "Ashton/Island Park Eight Allotment Range Grazing Analysis",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r04/caribou-targhee/projects/304293": {
     "analysis_type": "Environmental Assessment",
@@ -517,7 +517,7 @@
     "forest_code": "caribou-targhee",
     "forest_name": "Caribou-Targhee National Forests",
     "name": "Middle Creek and West Indian Creek Grazing Analysis",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r04/caribou-targhee/projects/467737": {
     "analysis_type": "Environmental Assessment",
@@ -525,7 +525,7 @@
     "forest_code": "caribou-targhee",
     "forest_name": "Caribou-Targhee National Forests",
     "name": "Freeman Ridge Exploration Project",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r04/caribou-targhee/projects/52904": {
     "analysis_type": "Environmental Impact Statement",
@@ -583,6 +583,14 @@
     "name": "RC2 Mink Creek Fiber Project",
     "status": ""
   },
+  "https://www.fs.usda.gov/r04/payette/projects/156223": {
+    "analysis_type": "",
+    "first_seen": "2026-12-21",
+    "forest_code": "boise-payette",
+    "forest_name": "Boise & Payette National Forests",
+    "name": "East Fork Weiser River Bull Trout Conservation Project",
+    "status": "Unknown"
+  },
   "https://www.fs.usda.gov/r04/payette/projects/21966": {
     "analysis_type": "Environmental Assessment",
     "first_seen": "2026-09-08",
@@ -605,7 +613,7 @@
     "forest_code": "boise-payette",
     "forest_name": "Boise & Payette National Forests",
     "name": "Fall Creek/Whitebird C&H Allotment Cow Camp Cabin Reestablishment",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r04/payette/projects/287046": {
     "analysis_type": "Categorical Exclusion",
@@ -621,7 +629,7 @@
     "forest_code": "boise-payette",
     "forest_name": "Boise & Payette National Forests",
     "name": "Little Round Healthy Forests Restoration Act Project",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r04/payette/projects/287479": {
     "analysis_type": "Categorical Exclusion",
@@ -629,7 +637,7 @@
     "forest_code": "boise-payette",
     "forest_name": "Boise & Payette National Forests",
     "name": "Council Ranger District 2022-2024 Post-fire Reforestation # 67112",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r04/payette/projects/287482": {
     "analysis_type": "Environmental Assessment",
@@ -637,7 +645,7 @@
     "forest_code": "boise-payette",
     "forest_name": "Boise & Payette National Forests",
     "name": "East Fork South Fork Restoration and Access Management Plan",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r04/payette/projects/287485": {
     "analysis_type": "Categorical Exclusion",
@@ -645,7 +653,7 @@
     "forest_code": "boise-payette",
     "forest_name": "Boise & Payette National Forests",
     "name": "Johnson Holding Pasture and Corral",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r04/payette/projects/287488": {
     "analysis_type": "Categorical Exclusion",
@@ -653,7 +661,7 @@
     "forest_code": "boise-payette",
     "forest_name": "Boise & Payette National Forests",
     "name": "Lucky Ben Mine Investigation",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r04/payette/projects/287491": {
     "analysis_type": "Categorical Exclusion",
@@ -669,7 +677,7 @@
     "forest_code": "boise-payette",
     "forest_name": "Boise & Payette National Forests",
     "name": "Vaux Mine Investigation",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r04/payette/projects/430904": {
     "analysis_type": "Categorical Exclusion",
@@ -677,7 +685,7 @@
     "forest_code": "boise-payette",
     "forest_name": "Boise & Payette National Forests",
     "name": "Old Bear Creek Trail Incorporation",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r04/payette/projects/430905": {
     "analysis_type": "Categorical Exclusion",
@@ -685,7 +693,7 @@
     "forest_code": "boise-payette",
     "forest_name": "Boise & Payette National Forests",
     "name": "Cold Springs Trail Re-establishment",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r04/payette/projects/442939": {
     "analysis_type": "Categorical Exclusion",
@@ -693,7 +701,7 @@
     "forest_code": "boise-payette",
     "forest_name": "Boise & Payette National Forests",
     "name": "Tartar Fire Salvage and Sanitation Project",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r04/payette/projects/464324": {
     "analysis_type": "Categorical Exclusion",
@@ -701,7 +709,7 @@
     "forest_code": "boise-payette",
     "forest_name": "Boise & Payette National Forests",
     "name": "HOOK EXPLORATION DRILLING",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r04/payette/projects/54805": {
     "analysis_type": "Decision Memo",
@@ -845,7 +853,7 @@
     "forest_code": "salmon-challis",
     "forest_name": "Salmon-Challis National Forest",
     "name": "Kelly Creek Bridge",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r04/salmon-challis/projects/274752": {
     "analysis_type": "Categorical Exclusion",
@@ -853,7 +861,7 @@
     "forest_code": "salmon-challis",
     "forest_name": "Salmon-Challis National Forest",
     "name": "Bench Creek Vegetation Project",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r04/salmon-challis/projects/307855": {
     "analysis_type": "Categorical Exclusion",
@@ -861,7 +869,7 @@
     "forest_code": "salmon-challis",
     "forest_name": "Salmon-Challis National Forest",
     "name": "Sheep Creek Trail Connector",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r04/salmon-challis/projects/308248": {
     "analysis_type": "Categorical Exclusion",
@@ -869,7 +877,7 @@
     "forest_code": "salmon-challis",
     "forest_name": "Salmon-Challis National Forest",
     "name": "Deep Rabbit Fuel Break",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r04/salmon-challis/projects/308256": {
     "analysis_type": "Categorical Exclusion",
@@ -885,7 +893,7 @@
     "forest_code": "salmon-challis",
     "forest_name": "Salmon-Challis National Forest",
     "name": "Mill Creek Sanitation",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r04/salmon-challis/projects/308264": {
     "analysis_type": "Categorical Exclusion",
@@ -901,7 +909,7 @@
     "forest_code": "salmon-challis",
     "forest_name": "Salmon-Challis National Forest",
     "name": "Peel Tree Vegetation Project",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r04/salmon-challis/projects/308266": {
     "analysis_type": "Categorical Exclusion",
@@ -909,7 +917,7 @@
     "forest_code": "salmon-challis",
     "forest_name": "Salmon-Challis National Forest",
     "name": "Shoup Land Exchange",
-    "status": ""
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r04/salmon-challis/projects/308267": {
     "analysis_type": "Environmental Assessment",
@@ -917,7 +925,7 @@
     "forest_code": "salmon-challis",
     "forest_name": "Salmon-Challis National Forest",
     "name": "2026 North Fork Sheep Creek Placer",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r04/salmon-challis/projects/371775": {
     "analysis_type": "Categorical Exclusion",
@@ -925,7 +933,7 @@
     "forest_code": "salmon-challis",
     "forest_name": "Salmon-Challis National Forest",
     "name": "New Leadore Station Conveyance and Cyprus Hill Decommission",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r04/salmon-challis/projects/395610": {
     "analysis_type": "Categorical Exclusion",
@@ -941,7 +949,7 @@
     "forest_code": "salmon-challis",
     "forest_name": "Salmon-Challis National Forest",
     "name": "Darling Creek Vegetation Project",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r04/salmon-challis/projects/59074": {
     "analysis_type": "Decision Memo",
@@ -1253,7 +1261,7 @@
     "forest_code": "socal",
     "forest_name": "Southern CA National Forests",
     "name": "Trabuco Road and Bridge Stabilization",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/cleveland/projects/253186": {
     "analysis_type": "Categorical Exclusion",
@@ -1277,7 +1285,7 @@
     "forest_code": "socal",
     "forest_name": "Southern CA National Forests",
     "name": "Laguna Mountain Forest Restoration",
-    "status": "Pre NEPA"
+    "status": "In Progress"
   },
   "https://www.fs.usda.gov/r05/cleveland/projects/66932": {
     "analysis_type": "Environmental Assessment",
@@ -1293,7 +1301,7 @@
     "forest_code": "tahoe-eldorado",
     "forest_name": "Tahoe & Eldorado National Forests",
     "name": "Long Canyon Watershed Protection",
-    "status": "Pre NEPA"
+    "status": "In Progress"
   },
   "https://www.fs.usda.gov/r05/eldorado/projects/299279": {
     "analysis_type": "Environmental Impact Statement",
@@ -1301,7 +1309,7 @@
     "forest_code": "tahoe-eldorado",
     "forest_name": "Tahoe & Eldorado National Forests",
     "name": "Eldorado National Forest Over Snow Vehicle Use Designation",
-    "status": "Pre NEPA"
+    "status": "Analysis Complete"
   },
   "https://www.fs.usda.gov/r05/eldorado/projects/63359": {
     "analysis_type": "Environmental Assessment",
@@ -1365,7 +1373,7 @@
     "forest_code": "inyo-sequoia",
     "forest_name": "Inyo & Sequoia National Forests",
     "name": "Long Valley Exploration Drilling",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/inyo/projects/47317": {
     "analysis_type": "Decision Memo",
@@ -1513,7 +1521,15 @@
     "forest_code": "socal",
     "forest_name": "Southern CA National Forests",
     "name": "Big Bear Mountain Resort Master Development Plan Projects",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
+  },
+  "https://www.fs.usda.gov/r05/johnwayne/projects/334173": {
+    "analysis_type": "Categorical Exclusion",
+    "first_seen": "2026-12-22",
+    "forest_code": "socal",
+    "forest_name": "Southern CA National Forests",
+    "name": "Mountaintop Ranger District Administrative Site Hazardous Fuels Reduction",
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/klamath/projects/142224": {
     "first_seen": "2026-05-28",
@@ -1545,7 +1561,7 @@
     "forest_code": "klamath",
     "forest_name": "Klamath National Forest",
     "name": "Windler Bar Habitat Enhancement",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/klamath/projects/301826": {
     "analysis_type": "Environmental Assessment",
@@ -1553,7 +1569,7 @@
     "forest_code": "klamath",
     "forest_name": "Klamath National Forest",
     "name": "Klamath and Shasta-Trinity National Forests' Prescribed Fire Project",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/klamath/projects/306270": {
     "analysis_type": "Environmental Assessment",
@@ -1561,7 +1577,7 @@
     "forest_code": "klamath",
     "forest_name": "Klamath National Forest",
     "name": "McKinney Fire Restoration",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/klamath/projects/309802": {
     "analysis_type": "Environmental Assessment",
@@ -1569,7 +1585,7 @@
     "forest_code": "klamath",
     "forest_name": "Klamath National Forest",
     "name": "Seiad Restoration Thin",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/klamath/projects/309804": {
     "analysis_type": "Environmental Assessment",
@@ -1577,7 +1593,7 @@
     "forest_code": "klamath",
     "forest_name": "Klamath National Forest",
     "name": "Discovery Day Mine",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/klamath/projects/342312": {
     "analysis_type": "Categorical Exclusion",
@@ -1585,7 +1601,7 @@
     "forest_code": "klamath",
     "forest_name": "Klamath National Forest",
     "name": "Cal-Ore A-Cam",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/klamath/projects/367218": {
     "analysis_type": "Categorical Exclusion",
@@ -1593,7 +1609,7 @@
     "forest_code": "klamath",
     "forest_name": "Klamath National Forest",
     "name": "Callahan Water District SUP Amendment 3",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/klamath/projects/394014": {
     "analysis_type": "Categorical Exclusion",
@@ -1601,7 +1617,7 @@
     "forest_code": "klamath",
     "forest_name": "Klamath National Forest",
     "name": "Cecilville Fire & Hose Company DBA Salmon River Volunteer Fire and Rescue Permit Amendment",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/klamath/projects/394470": {
     "analysis_type": "Categorical Exclusion",
@@ -1617,7 +1633,7 @@
     "forest_code": "klamath",
     "forest_name": "Klamath National Forest",
     "name": "American Dark Fiber - Route 97",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/klamath/projects/54174": {
     "analysis_type": "Decision Memo",
@@ -1693,7 +1709,7 @@
     "forest_code": "lassen-modoc",
     "forest_name": "Lassen & Modoc National Forests",
     "name": "Champs and McCoy Meadow Restoration",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/lassen/projects/38529": {
     "analysis_type": "Decision Memo",
@@ -1709,7 +1725,7 @@
     "forest_code": "lassen-modoc",
     "forest_name": "Lassen & Modoc National Forests",
     "name": "Dixie Postfire Restoration and Recovery Project - Decision 2",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/lassen/projects/450041": {
     "analysis_type": "Categorical Exclusion",
@@ -1717,7 +1733,7 @@
     "forest_code": "lassen-modoc",
     "forest_name": "Lassen & Modoc National Forests",
     "name": "Lassen National Forest Cooperative Roadside Fuelbreaks Project",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/lassen/projects/471969": {
     "analysis_type": "Environmental Assessment",
@@ -1725,7 +1741,7 @@
     "forest_code": "lassen-modoc",
     "forest_name": "Lassen & Modoc National Forests",
     "name": "Backbone Project",
-    "status": "Pre NEPA"
+    "status": "In Progress"
   },
   "https://www.fs.usda.gov/r05/lassen/projects/50770": {
     "analysis_type": "Environmental Assessment",
@@ -1845,7 +1861,7 @@
     "forest_code": "lospadres",
     "forest_name": "Los Padres National Forest",
     "name": "Establishing Interim Direction for Oil & Gas Leasing Management",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/lospadres/projects/213429": {
     "first_seen": "2026-05-28",
@@ -1865,7 +1881,7 @@
     "forest_code": "lospadres",
     "forest_name": "Los Padres National Forest",
     "name": "Wildfire Risk Reduction Project PALS # 62369",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/lospadres/projects/293807": {
     "analysis_type": "Categorical Exclusion",
@@ -1873,7 +1889,7 @@
     "forest_code": "lospadres",
     "forest_name": "Los Padres National Forest",
     "name": "Mount Pinos Forest Health Project -  PALS #58380",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/lospadres/projects/360255": {
     "analysis_type": "Categorical Exclusion",
@@ -1881,7 +1897,7 @@
     "forest_code": "lospadres",
     "forest_name": "Los Padres National Forest",
     "name": "Los Prietos Office Trailers Utilities Project",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/lospadres/projects/424038": {
     "analysis_type": "Categorical Exclusion",
@@ -1889,7 +1905,7 @@
     "forest_code": "lospadres",
     "forest_name": "Los Padres National Forest",
     "name": "Little Pine Mountain Reforestation Project",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/lospadres/projects/467739": {
     "analysis_type": "Categorical Exclusion",
@@ -1897,7 +1913,7 @@
     "forest_code": "lospadres",
     "forest_name": "Los Padres National Forest",
     "name": "Botanicals Trail Adoption",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/lospadres/projects/58213": {
     "analysis_type": "Decision Memo",
@@ -1973,7 +1989,7 @@
     "forest_code": "sixrivers-mendocino",
     "forest_name": "Six Rivers & Mendocino NFs",
     "name": "Parramore Stand Resiliency Project",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/mendocino/projects/165823": {
     "analysis_type": "Categorical Exclusion",
@@ -1981,7 +1997,7 @@
     "forest_code": "sixrivers-mendocino",
     "forest_name": "Six Rivers & Mendocino NFs",
     "name": "Horse Creek AOP Project",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/mendocino/projects/278378": {
     "analysis_type": "Categorical Exclusion",
@@ -1989,7 +2005,7 @@
     "forest_code": "sixrivers-mendocino",
     "forest_name": "Six Rivers & Mendocino NFs",
     "name": "Elder Creek Reforestation and Resiliency Project",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/mendocino/projects/283041": {
     "analysis_type": "Environmental Assessment",
@@ -1997,7 +2013,7 @@
     "forest_code": "sixrivers-mendocino",
     "forest_name": "Six Rivers & Mendocino NFs",
     "name": "Mendocino National Forest Invasive Plant Treatment Project",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/mendocino/projects/284160": {
     "analysis_type": "Environmental Assessment",
@@ -2005,7 +2021,7 @@
     "forest_code": "sixrivers-mendocino",
     "forest_name": "Six Rivers & Mendocino NFs",
     "name": "McIsaac Ranch Land Exchange",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/mendocino/projects/45382": {
     "analysis_type": "Decision Memo",
@@ -2045,7 +2061,7 @@
     "forest_code": "lassen-modoc",
     "forest_name": "Lassen & Modoc National Forests",
     "name": "Bear Soup Forest Health Project",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/modoc/projects/434189": {
     "analysis_type": "Categorical Exclusion",
@@ -2053,7 +2069,7 @@
     "forest_code": "lassen-modoc",
     "forest_name": "Lassen & Modoc National Forests",
     "name": "Cal-Ore Telephone Company ReConnect 4 Fiber Optic Cable Installation",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/modoc/projects/56938": {
     "analysis_type": "Environmental Impact Statement",
@@ -2157,7 +2173,7 @@
     "forest_code": "plumas",
     "forest_name": "Plumas National Forest",
     "name": "Plumas National Forest Over-Snow Vehicle (OSV) Use Designation",
-    "status": "Pre NEPA"
+    "status": "Analysis Complete"
   },
   "https://www.fs.usda.gov/r05/plumas/projects/307845": {
     "analysis_type": "Categorical Exclusion",
@@ -2165,7 +2181,7 @@
     "forest_code": "plumas",
     "forest_name": "Plumas National Forest",
     "name": "Claremont Trails Project",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/plumas/projects/350771": {
     "analysis_type": "Categorical Exclusion",
@@ -2173,7 +2189,7 @@
     "forest_code": "plumas",
     "forest_name": "Plumas National Forest",
     "name": "FRRD Tamarack Flat Corral",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/plumas/projects/58343": {
     "analysis_type": "Decision Memo",
@@ -2293,7 +2309,7 @@
     "forest_code": "inyo-sequoia",
     "forest_name": "Inyo & Sequoia National Forests",
     "name": "Verbenone Application to Protect Mature Sugar Pine",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/sequoia/projects/257971": {
     "analysis_type": "Categorical Exclusion",
@@ -2301,7 +2317,7 @@
     "forest_code": "inyo-sequoia",
     "forest_name": "Inyo & Sequoia National Forests",
     "name": "Bear Creek Road (J37) Hazard Tree and Fuels Project",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/sequoia/projects/279928": {
     "analysis_type": "Categorical Exclusion",
@@ -2309,7 +2325,7 @@
     "forest_code": "inyo-sequoia",
     "forest_name": "Inyo & Sequoia National Forests",
     "name": "Starvation Creek Grove Hazardous Fuels Reduction",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/sequoia/projects/305811": {
     "analysis_type": "Environmental Assessment",
@@ -2325,7 +2341,7 @@
     "forest_code": "inyo-sequoia",
     "forest_name": "Inyo & Sequoia National Forests",
     "name": "Balch Park  and Blue Ridge Road Fuels Management and Hazard Tree Mitigation Project",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/sequoia/projects/370314": {
     "analysis_type": "Categorical Exclusion",
@@ -2333,7 +2349,7 @@
     "forest_code": "inyo-sequoia",
     "forest_name": "Inyo & Sequoia National Forests",
     "name": "Horse Meadow Hydrologic Restoration Project",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/sequoia/projects/371778": {
     "analysis_type": "Categorical Exclusion",
@@ -2341,7 +2357,7 @@
     "forest_code": "inyo-sequoia",
     "forest_name": "Inyo & Sequoia National Forests",
     "name": "Peppermint Work Center TSI Trailer Removal",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/sequoia/projects/61326": {
     "analysis_type": "Environmental Assessment",
@@ -2417,7 +2433,7 @@
     "forest_code": "shasta-trinity",
     "forest_name": "Shasta-Trinity National Forest",
     "name": "Root Fire Hazard Abatement Project",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/shasta-trinity/projects/261934": {
     "analysis_type": "Categorical Exclusion",
@@ -2425,7 +2441,7 @@
     "forest_code": "shasta-trinity",
     "forest_name": "Shasta-Trinity National Forest",
     "name": "Trinity Divide / Lakehead Cooperative Fuel Break Project",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/shasta-trinity/projects/261937": {
     "analysis_type": "Categorical Exclusion",
@@ -2433,7 +2449,7 @@
     "forest_code": "shasta-trinity",
     "forest_name": "Shasta-Trinity National Forest",
     "name": "Pit/Curl Cooperative Fuel Break Project",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/shasta-trinity/projects/285593": {
     "analysis_type": "Environmental Assessment",
@@ -2441,7 +2457,7 @@
     "forest_code": "shasta-trinity",
     "forest_name": "Shasta-Trinity National Forest",
     "name": "Junction City Community Risk Reduction Project PALS #68960",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/shasta-trinity/projects/305816": {
     "analysis_type": "Environmental Assessment",
@@ -2449,7 +2465,7 @@
     "forest_code": "shasta-trinity",
     "forest_name": "Shasta-Trinity National Forest",
     "name": "Ash Creek Forest Health and Fuels Reduction Project",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/shasta-trinity/projects/309384": {
     "analysis_type": "Environmental Assessment",
@@ -2457,7 +2473,7 @@
     "forest_code": "shasta-trinity",
     "forest_name": "Shasta-Trinity National Forest",
     "name": "Big Ranch Community Risk Reduction",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/shasta-trinity/projects/309395": {
     "analysis_type": "Environmental Assessment",
@@ -2465,7 +2481,7 @@
     "forest_code": "shasta-trinity",
     "forest_name": "Shasta-Trinity National Forest",
     "name": "North Trinity Community Risk Reduction",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/shasta-trinity/projects/35256": {
     "analysis_type": "Environmental Assessment",
@@ -2481,7 +2497,7 @@
     "forest_code": "shasta-trinity",
     "forest_name": "Shasta-Trinity National Forest",
     "name": "American Dark Fiber Middle Mile Broadband Project (ADF-F12-USFS-EN1)",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/shasta-trinity/projects/415792": {
     "analysis_type": "Categorical Exclusion",
@@ -2489,7 +2505,7 @@
     "forest_code": "shasta-trinity",
     "forest_name": "Shasta-Trinity National Forest",
     "name": "Bunny Flat",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/shasta-trinity/projects/44237": {
     "analysis_type": "Decision Memo",
@@ -2629,7 +2645,31 @@
     "forest_code": "sierra",
     "forest_name": "Sierra National Forest",
     "name": "Sierra Vista South Restoration",
-    "status": "Pre NEPA"
+    "status": "Unknown"
+  },
+  "https://www.fs.usda.gov/r05/sierra/projects/278380": {
+    "analysis_type": "Categorical Exclusion",
+    "first_seen": "2026-12-22",
+    "forest_code": "sierra",
+    "forest_name": "Sierra National Forest",
+    "name": "Graham Restoration Project",
+    "status": "Unknown"
+  },
+  "https://www.fs.usda.gov/r05/sierra/projects/278803": {
+    "analysis_type": "Categorical Exclusion",
+    "first_seen": "2026-12-22",
+    "forest_code": "sierra",
+    "forest_name": "Sierra National Forest",
+    "name": "Gigantea Fuels Reduction and Restoration Project",
+    "status": "Unknown"
+  },
+  "https://www.fs.usda.gov/r05/sierra/projects/278804": {
+    "analysis_type": "Categorical Exclusion",
+    "first_seen": "2026-12-22",
+    "forest_code": "sierra",
+    "forest_name": "Sierra National Forest",
+    "name": "Kaiser East Restoration Project",
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/sierra/projects/283462": {
     "analysis_type": "Categorical Exclusion",
@@ -2637,7 +2677,7 @@
     "forest_code": "sierra",
     "forest_name": "Sierra National Forest",
     "name": "Bass Lake Ranger District Meadow Restoration: McCreary Meadow",
-    "status": "In Progress"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/sierra/projects/284165": {
     "analysis_type": "Environmental Assessment",
@@ -2645,7 +2685,7 @@
     "forest_code": "sierra",
     "forest_name": "Sierra National Forest",
     "name": "Tenaya Project",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/sierra/projects/284172": {
     "analysis_type": "Categorical Exclusion",
@@ -2653,7 +2693,7 @@
     "forest_code": "sierra",
     "forest_name": "Sierra National Forest",
     "name": "Mariposa County, SR 140, Fiber Optic Project",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/sierra/projects/284173": {
     "analysis_type": "Categorical Exclusion",
@@ -2661,7 +2701,7 @@
     "forest_code": "sierra",
     "forest_name": "Sierra National Forest",
     "name": "Cavin-Reyes Easement",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/sierra/projects/284174": {
     "analysis_type": "Categorical Exclusion",
@@ -2669,7 +2709,7 @@
     "forest_code": "sierra",
     "forest_name": "Sierra National Forest",
     "name": "Sivils Holding Field",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/sierra/projects/285601": {
     "analysis_type": "Environmental Assessment",
@@ -2677,7 +2717,7 @@
     "forest_code": "sierra",
     "forest_name": "Sierra National Forest",
     "name": "Bungalow Fuels Reduction and Landscape Restoration Project",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/sierra/projects/285604": {
     "analysis_type": "Categorical Exclusion",
@@ -2685,7 +2725,7 @@
     "forest_code": "sierra",
     "forest_name": "Sierra National Forest",
     "name": "Nutmeg Bridge Replacement",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/sierra/projects/286035": {
     "analysis_type": "Environmental Assessment",
@@ -2693,7 +2733,7 @@
     "forest_code": "sierra",
     "forest_name": "Sierra National Forest",
     "name": "Garnet Post Fire Restoration Project Decision #1",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/sierra/projects/312964": {
     "analysis_type": "Categorical Exclusion",
@@ -2701,7 +2741,7 @@
     "forest_code": "sierra",
     "forest_name": "Sierra National Forest",
     "name": "Emergency Control of Spanish Broom in the Garnet Fire Area",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/sierra/projects/440355": {
     "analysis_type": "Environmental Assessment",
@@ -2709,7 +2749,7 @@
     "forest_code": "sierra",
     "forest_name": "Sierra National Forest",
     "name": "Rodgers Ridge & Sweetwater Grazing Allotments",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/sierra/projects/63529": {
     "analysis_type": "Decision Memo",
@@ -2773,7 +2813,7 @@
     "forest_code": "sixrivers-mendocino",
     "forest_name": "Six Rivers & Mendocino NFs",
     "name": "Bucktail Vegetation Management Project",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/sixrivers/projects/305817": {
     "analysis_type": "Environmental Assessment",
@@ -2781,7 +2821,7 @@
     "forest_code": "sixrivers-mendocino",
     "forest_name": "Six Rivers & Mendocino NFs",
     "name": "South Fork Mountain Vegetation Management Project",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/sixrivers/projects/306262": {
     "analysis_type": "Categorical Exclusion",
@@ -2789,7 +2829,7 @@
     "forest_code": "sixrivers-mendocino",
     "forest_name": "Six Rivers & Mendocino NFs",
     "name": "Trinity Summit Restoration Project",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/sixrivers/projects/311189": {
     "analysis_type": "Environmental Assessment",
@@ -2797,7 +2837,7 @@
     "forest_code": "sixrivers-mendocino",
     "forest_name": "Six Rivers & Mendocino NFs",
     "name": "Ikxariyátuuyship Integrated Fire Management Project",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/sixrivers/projects/36243": {
     "analysis_type": "Decision Memo",
@@ -2869,7 +2909,7 @@
     "forest_code": "stanislaus",
     "forest_name": "Stanislaus National Forest",
     "name": "Pinecrest and Meadowview Campground Improvements",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/stanislaus/projects/307844": {
     "analysis_type": "Categorical Exclusion",
@@ -2885,7 +2925,7 @@
     "forest_code": "stanislaus",
     "forest_name": "Stanislaus National Forest",
     "name": "Pinecrest Basin Management Direction - Community Center: Forest Plan Amendment and Special Use Permi",
-    "status": "In Progress"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/stanislaus/projects/313382": {
     "analysis_type": "Categorical Exclusion",
@@ -2901,7 +2941,7 @@
     "forest_code": "stanislaus",
     "forest_name": "Stanislaus National Forest",
     "name": "Sierra Nevada Communications Strawberry-Summer Hill Last Mile Fiber",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/stanislaus/projects/394465": {
     "analysis_type": "Categorical Exclusion",
@@ -2925,7 +2965,7 @@
     "forest_code": "stanislaus",
     "forest_name": "Stanislaus National Forest",
     "name": "Upper Hwy. 108 Non-Motorized Trails",
-    "status": "Pre NEPA"
+    "status": "Pre-NEPA"
   },
   "https://www.fs.usda.gov/r05/stanislaus/projects/61982": {
     "analysis_type": "Decision Memo",
@@ -3037,7 +3077,7 @@
     "forest_code": "tahoe-eldorado",
     "forest_name": "Tahoe & Eldorado National Forests",
     "name": "Hobart Forest Health and Meadow Restoration Project",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/tahoe/projects/269423": {
     "analysis_type": "Categorical Exclusion",
@@ -3045,7 +3085,7 @@
     "forest_code": "tahoe-eldorado",
     "forest_name": "Tahoe & Eldorado National Forests",
     "name": "PG&E Telecommunications Monopole at Ruby Bluff",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/tahoe/projects/289913": {
     "analysis_type": "Categorical Exclusion",
@@ -3053,7 +3093,7 @@
     "forest_code": "tahoe-eldorado",
     "forest_name": "Tahoe & Eldorado National Forests",
     "name": "Giant King Campgrounds Fuel Reduction Project",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/tahoe/projects/295449": {
     "analysis_type": "Environmental Impact Statement",
@@ -3061,7 +3101,7 @@
     "forest_code": "tahoe-eldorado",
     "forest_name": "Tahoe & Eldorado National Forests",
     "name": "Sugar Pine Project Water Right Permit 15375 Extension and Radial Gates Installation",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/tahoe/projects/295450": {
     "analysis_type": "Environmental Assessment",
@@ -3069,7 +3109,7 @@
     "forest_code": "tahoe-eldorado",
     "forest_name": "Tahoe & Eldorado National Forests",
     "name": "Mosquito Fire Restoration",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/tahoe/projects/298775": {
     "analysis_type": "Environmental Assessment",
@@ -3077,7 +3117,7 @@
     "forest_code": "tahoe-eldorado",
     "forest_name": "Tahoe & Eldorado National Forests",
     "name": "Shirttail Forest Restoration Project",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/tahoe/projects/299261": {
     "analysis_type": "Categorical Exclusion",
@@ -3085,7 +3125,7 @@
     "forest_code": "tahoe-eldorado",
     "forest_name": "Tahoe & Eldorado National Forests",
     "name": "PG&E Weather Stations Yuba River RD 2026",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/tahoe/projects/299263": {
     "analysis_type": "Categorical Exclusion",
@@ -3093,7 +3133,7 @@
     "forest_code": "tahoe-eldorado",
     "forest_name": "Tahoe & Eldorado National Forests",
     "name": "NID Canal Vegetation Management Project Yuba River RD 2026",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/tahoe/projects/302691": {
     "analysis_type": "Environmental Impact Statement",
@@ -3101,7 +3141,7 @@
     "forest_code": "tahoe-eldorado",
     "forest_name": "Tahoe & Eldorado National Forests",
     "name": "North Yuba Landscape Resilience Project",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/tahoe/projects/302695": {
     "analysis_type": "Environmental Assessment",
@@ -3109,7 +3149,7 @@
     "forest_code": "tahoe-eldorado",
     "forest_name": "Tahoe & Eldorado National Forests",
     "name": "Tahoe National Forest E-Bike Trail Designation",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/tahoe/projects/309805": {
     "analysis_type": "Categorical Exclusion",
@@ -3117,7 +3157,7 @@
     "forest_code": "tahoe-eldorado",
     "forest_name": "Tahoe & Eldorado National Forests",
     "name": "Boreal-Woodward Tahoe Mountain Bike Trail Development",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/tahoe/projects/318252": {
     "analysis_type": "Categorical Exclusion",
@@ -3133,7 +3173,7 @@
     "forest_code": "tahoe-eldorado",
     "forest_name": "Tahoe & Eldorado National Forests",
     "name": "Star Crest Mine",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/tahoe/projects/442935": {
     "analysis_type": "Categorical Exclusion",
@@ -3141,7 +3181,7 @@
     "forest_code": "tahoe-eldorado",
     "forest_name": "Tahoe & Eldorado National Forests",
     "name": "American River AML 2026",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r05/tahoe/projects/45914": {
     "analysis_type": "Environmental Impact Statement",
@@ -3461,7 +3501,7 @@
     "forest_code": "deschutes",
     "forest_name": "Deschutes National Forest",
     "name": "Crate Vegetation Management Project and Site-Specific Forest Plan Amendment",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/deschutes/projects/296931": {
     "analysis_type": "Environmental Assessment",
@@ -3477,7 +3517,7 @@
     "forest_code": "deschutes",
     "forest_name": "Deschutes National Forest",
     "name": "MODA Active Management Project",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/deschutes/projects/306265": {
     "first_seen": "2026-05-28",
@@ -3505,7 +3545,7 @@
     "forest_code": "deschutes",
     "forest_name": "Deschutes National Forest",
     "name": "Upper Black Butte Swamp Restoration",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/deschutes/projects/308226": {
     "first_seen": "2026-05-28",
@@ -3541,7 +3581,7 @@
     "forest_code": "deschutes",
     "forest_name": "Deschutes National Forest",
     "name": "North Basin",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/deschutes/projects/351294": {
     "analysis_type": "Environmental Assessment",
@@ -3549,7 +3589,7 @@
     "forest_code": "deschutes",
     "forest_name": "Deschutes National Forest",
     "name": "Sisters Canyons Active Restoration Project",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/deschutes/projects/387325": {
     "analysis_type": "Environmental Assessment",
@@ -3557,7 +3597,7 @@
     "forest_code": "deschutes",
     "forest_name": "Deschutes National Forest",
     "name": "2026 Newberry Geothermal Consent to Lease",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/deschutes/projects/389492": {
     "analysis_type": "Categorical Exclusion",
@@ -3565,7 +3605,7 @@
     "forest_code": "deschutes",
     "forest_name": "Deschutes National Forest",
     "name": "GTN Compressor Station 12 Vegetation Manangement",
-    "status": "In Progress"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/deschutes/projects/409790": {
     "analysis_type": "Categorical Exclusion",
@@ -3573,7 +3613,7 @@
     "forest_code": "deschutes",
     "forest_name": "Deschutes National Forest",
     "name": "2026 Crescent Lake 25 Recreation Residence Rebuild",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/deschutes/projects/411684": {
     "analysis_type": "Environmental Assessment",
@@ -3581,7 +3621,7 @@
     "forest_code": "deschutes",
     "forest_name": "Deschutes National Forest",
     "name": "Akawa Butte Fire Recovery",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/deschutes/projects/417360": {
     "analysis_type": "Categorical Exclusion",
@@ -3589,7 +3629,7 @@
     "forest_code": "deschutes",
     "forest_name": "Deschutes National Forest",
     "name": "2026 Crescent and Odell Lakes Recreation Residence Projects Batch 2",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/deschutes/projects/66207": {
     "analysis_type": "Decision Memo",
@@ -3717,7 +3757,7 @@
     "forest_code": "fremont-umatilla",
     "forest_name": "Fremont-Winema & Umatilla NFs",
     "name": "Paradise Restoration Project",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/fremont-winema/projects/308250": {
     "analysis_type": "Environmental Assessment",
@@ -3725,7 +3765,7 @@
     "forest_code": "fremont-umatilla",
     "forest_name": "Fremont-Winema & Umatilla NFs",
     "name": "Post-fire Competing Vegetation Management",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/fremont-winema/projects/331704": {
     "analysis_type": "Categorical Exclusion",
@@ -3733,7 +3773,7 @@
     "forest_code": "fremont-umatilla",
     "forest_name": "Fremont-Winema & Umatilla NFs",
     "name": "Lake of the Woods Fuel Break",
-    "status": "In Progress"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/fremont-winema/projects/382588": {
     "analysis_type": "Categorical Exclusion",
@@ -3741,7 +3781,7 @@
     "forest_code": "fremont-umatilla",
     "forest_name": "Fremont-Winema & Umatilla NFs",
     "name": "Klamath Landscape Resiliency: Annie Creek",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/fremont-winema/projects/416274": {
     "analysis_type": "Environmental Assessment",
@@ -3981,7 +4021,7 @@
     "forest_code": "malheur",
     "forest_name": "Malheur National Forest",
     "name": "Austin",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/malheur/projects/44570": {
     "analysis_type": "Environmental Assessment",
@@ -4048,7 +4088,7 @@
     "forest_code": "mbs",
     "forest_name": "Mt. Baker-Snoqualmie National Forest",
     "name": "Martin Gap Restoration Thinning Project",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/mbs/projects/284163": {
     "analysis_type": "Environmental Assessment",
@@ -4072,7 +4112,7 @@
     "forest_code": "mbs",
     "forest_name": "Mt. Baker-Snoqualmie National Forest",
     "name": "Forestwide Thinning Analysis",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/mbs/projects/298760": {
     "analysis_type": "Categorical Exclusion",
@@ -4276,7 +4316,7 @@
     "forest_code": "mthood",
     "forest_name": "Mt. Hood National Forest",
     "name": "MTH Anvil Vegetation Management Project",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/mthood/projects/298767": {
     "analysis_type": "Environmental Impact Statement",
@@ -4284,7 +4324,7 @@
     "forest_code": "mthood",
     "forest_name": "Mt. Hood National Forest",
     "name": "MTH Clear Branch Dam Remediation",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/mthood/projects/298769": {
     "analysis_type": "Categorical Exclusion",
@@ -4292,7 +4332,7 @@
     "forest_code": "mthood",
     "forest_name": "Mt. Hood National Forest",
     "name": "MTH Lost Lake Late Successional Reserve Acre Swap",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/mthood/projects/305291": {
     "analysis_type": "Categorical Exclusion",
@@ -4300,7 +4340,7 @@
     "forest_code": "mthood",
     "forest_name": "Mt. Hood National Forest",
     "name": "MTH Timberline Chairlifts and Improvements",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/mthood/projects/318700": {
     "analysis_type": "Categorical Exclusion",
@@ -4316,7 +4356,7 @@
     "forest_code": "mthood",
     "forest_name": "Mt. Hood National Forest",
     "name": "MTH Wildcat Good Neighbor Authority (GNA) Project",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/mthood/projects/328087": {
     "analysis_type": "Environmental Impact Statement",
@@ -4324,7 +4364,7 @@
     "forest_code": "mthood",
     "forest_name": "Mt. Hood National Forest",
     "name": "South Wasco Ecosystem Resiliency",
-    "status": "Pre NEPA"
+    "status": "Pre-NEPA"
   },
   "https://www.fs.usda.gov/r06/mthood/projects/328515": {
     "analysis_type": "Environmental Assessment",
@@ -4340,7 +4380,7 @@
     "forest_code": "mthood",
     "forest_name": "Mt. Hood National Forest",
     "name": "MTH Camp Good Neighbor Authority (GNA) Project",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/mthood/projects/330040": {
     "analysis_type": "Categorical Exclusion",
@@ -4348,7 +4388,7 @@
     "forest_code": "mthood",
     "forest_name": "Mt. Hood National Forest",
     "name": "MTH Trapper Spring Good Neighbor Authority (GNA) Project",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/mthood/projects/352304": {
     "analysis_type": "Categorical Exclusion",
@@ -4356,7 +4396,7 @@
     "forest_code": "mthood",
     "forest_name": "Mt. Hood National Forest",
     "name": "MTH Skibowl Trail Widening",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/mthood/projects/359823": {
     "analysis_type": "Categorical Exclusion",
@@ -4364,7 +4404,7 @@
     "forest_code": "mthood",
     "forest_name": "Mt. Hood National Forest",
     "name": "MTH Timberline Tree Removal at Jeff Flood Chairlift",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/mthood/projects/375800": {
     "analysis_type": "Categorical Exclusion",
@@ -4372,7 +4412,7 @@
     "forest_code": "mthood",
     "forest_name": "Mt. Hood National Forest",
     "name": "MTH PGE Brightwood-Rhododendron Right-of-Way Access",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/mthood/projects/458278": {
     "analysis_type": "Categorical Exclusion",
@@ -4380,7 +4420,7 @@
     "forest_code": "mthood",
     "forest_name": "Mt. Hood National Forest",
     "name": "Cascade Huts Relocation",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/mthood/projects/466972": {
     "analysis_type": "Environmental Assessment",
@@ -4388,7 +4428,7 @@
     "forest_code": "mthood",
     "forest_name": "Mt. Hood National Forest",
     "name": "MTH Grasshopper Post-Fire Roadside Danger Tree Removal and Area Salvage",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/mthood/projects/475752": {
     "analysis_type": "Categorical Exclusion",
@@ -4503,8 +4543,12 @@
     "status": "Finding/Decision Complete"
   },
   "https://www.fs.usda.gov/r06/ochoco/projects/300085": {
+    "analysis_type": "Environmental Assessment",
     "first_seen": "2026-05-28",
-    "name": "Upper Trout and Bridge Creeks Vegetation Management Project"
+    "forest_code": "ochoco",
+    "forest_name": "Ochoco National Forest",
+    "name": "Upper Trout and Bridge Creeks Vegetation Management Project",
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/ochoco/projects/300086": {
     "analysis_type": "Environmental Assessment",
@@ -4512,7 +4556,7 @@
     "forest_code": "ochoco",
     "forest_name": "Ochoco National Forest",
     "name": "Mountain Creek Vegetation Management Project",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/ochoco/projects/303879": {
     "analysis_type": "Categorical Exclusion",
@@ -4544,7 +4588,7 @@
     "forest_code": "ochoco",
     "forest_name": "Ochoco National Forest",
     "name": "Wiley Flat Fire Aspen Stand Protection",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/ochoco/projects/380071": {
     "analysis_type": "Categorical Exclusion",
@@ -4552,7 +4596,7 @@
     "forest_code": "ochoco",
     "forest_name": "Ochoco National Forest",
     "name": "Juniper Fire BAR- Drill Seeding",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/ochoco/projects/431854": {
     "analysis_type": "Categorical Exclusion",
@@ -4560,7 +4604,7 @@
     "forest_code": "ochoco",
     "forest_name": "Ochoco National Forest",
     "name": "Mill Creek Salvage",
-    "status": ""
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/ochoco/projects/61651": {
     "analysis_type": "Environmental Assessment",
@@ -4628,7 +4672,15 @@
     "forest_code": "okanogan-wenatchee",
     "forest_name": "Okanogan-Wenatchee National Forest",
     "name": "Frazer Creek BDA 2026",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
+  },
+  "https://www.fs.usda.gov/r06/okanogan-wenatchee/projects/292358": {
+    "analysis_type": "Environmental Impact Statement",
+    "first_seen": "2026-12-21",
+    "forest_code": "okanogan-wenatchee",
+    "forest_name": "Okanogan-Wenatchee National Forest",
+    "name": "Holden Mine Site Phase 2 Proposed Plan  (2012 Record of Decision Amendment)",
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/okanogan-wenatchee/projects/301399": {
     "analysis_type": "Environmental Assessment",
@@ -4636,7 +4688,7 @@
     "forest_code": "okanogan-wenatchee",
     "forest_name": "Okanogan-Wenatchee National Forest",
     "name": "South Fork Tieton Prescribed Fire Project",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/okanogan-wenatchee/projects/301825": {
     "analysis_type": "Environmental Impact Statement",
@@ -4644,7 +4696,7 @@
     "forest_code": "okanogan-wenatchee",
     "forest_name": "Okanogan-Wenatchee National Forest",
     "name": "Planning and Management of Domestic Sheep and Goat Grazing within the Range of Bighorn Sheep",
-    "status": "Pre NEPA"
+    "status": "Analysis Complete"
   },
   "https://www.fs.usda.gov/r06/okanogan-wenatchee/projects/303872": {
     "analysis_type": "Environmental Assessment",
@@ -4660,7 +4712,7 @@
     "forest_code": "okanogan-wenatchee",
     "forest_name": "Okanogan-Wenatchee National Forest",
     "name": "Midnight Restoration",
-    "status": "In Progress"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/okanogan-wenatchee/projects/304269": {
     "analysis_type": "Environmental Assessment",
@@ -4668,7 +4720,7 @@
     "forest_code": "okanogan-wenatchee",
     "forest_name": "Okanogan-Wenatchee National Forest",
     "name": "Upper Methow",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/okanogan-wenatchee/projects/304284": {
     "analysis_type": "Environmental Assessment",
@@ -4676,7 +4728,7 @@
     "forest_code": "okanogan-wenatchee",
     "forest_name": "Okanogan-Wenatchee National Forest",
     "name": "Upper Swauk Restoration Project",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/okanogan-wenatchee/projects/344996": {
     "analysis_type": "Categorical Exclusion",
@@ -4684,7 +4736,7 @@
     "forest_code": "okanogan-wenatchee",
     "forest_name": "Okanogan-Wenatchee National Forest",
     "name": "Maple Canyon Restoration",
-    "status": "In Progress"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/okanogan-wenatchee/projects/349472": {
     "analysis_type": "Environmental Assessment",
@@ -4692,7 +4744,7 @@
     "forest_code": "okanogan-wenatchee",
     "forest_name": "Okanogan-Wenatchee National Forest",
     "name": "I-90 Snoqualmie Pass East - Public Safety/Wildlife Closure Area",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/okanogan-wenatchee/projects/395195": {
     "analysis_type": "Categorical Exclusion",
@@ -4700,7 +4752,7 @@
     "forest_code": "okanogan-wenatchee",
     "forest_name": "Okanogan-Wenatchee National Forest",
     "name": "OkaWen Whitebark Pine Elite Tree Protection Project",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/okanogan-wenatchee/projects/413577": {
     "analysis_type": "Environmental Assessment",
@@ -4708,7 +4760,7 @@
     "forest_code": "okanogan-wenatchee",
     "forest_name": "Okanogan-Wenatchee National Forest",
     "name": "Lower North Shore Landscape Restoration",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/okanogan-wenatchee/projects/434925": {
     "analysis_type": "Environmental Assessment",
@@ -4716,7 +4768,15 @@
     "forest_code": "okanogan-wenatchee",
     "forest_name": "Okanogan-Wenatchee National Forest",
     "name": "Little Giant Post-Fire Recovery Project - Phase 1",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
+  },
+  "https://www.fs.usda.gov/r06/okanogan-wenatchee/projects/475848": {
+    "analysis_type": "Categorical Exclusion",
+    "first_seen": "2026-12-21",
+    "forest_code": "okanogan-wenatchee",
+    "forest_name": "Okanogan-Wenatchee National Forest",
+    "name": "Wolf Creek Wood Enhancement",
+    "status": "Pre-NEPA"
   },
   "https://www.fs.usda.gov/r06/okanogan-wenatchee/projects/54502": {
     "analysis_type": "Decision Memo",
@@ -4836,7 +4896,7 @@
     "forest_code": "olympic",
     "forest_name": "Olympic National Forest",
     "name": "Canyon Forest Restoration",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/olympic/projects/399089": {
     "analysis_type": "Categorical Exclusion",
@@ -4844,7 +4904,7 @@
     "forest_code": "olympic",
     "forest_name": "Olympic National Forest",
     "name": "Satsop CE Campground Rebuild",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/olympic/projects/61801": {
     "analysis_type": "Decision Memo",
@@ -4972,7 +5032,7 @@
     "forest_code": "siuslaw",
     "forest_name": "Siuslaw National Forest",
     "name": "Yamina (Yamhill-Willamina) Restoration Project",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/siuslaw/projects/275836": {
     "analysis_type": "Categorical Exclusion",
@@ -4980,7 +5040,7 @@
     "forest_code": "siuslaw",
     "forest_name": "Siuslaw National Forest",
     "name": "Five Green Restoration Project",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/siuslaw/projects/53176": {
     "analysis_type": "Environmental Assessment",
@@ -5068,7 +5128,7 @@
     "forest_code": "fremont-umatilla",
     "forest_name": "Fremont-Winema & Umatilla NFs",
     "name": "Mt. Misery Snowshelter Relocation",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/umatilla/projects/285597": {
     "analysis_type": "Environmental Assessment",
@@ -5076,7 +5136,7 @@
     "forest_code": "fremont-umatilla",
     "forest_name": "Fremont-Winema & Umatilla NFs",
     "name": "Battle Bruin Integrated Vegetation Management Project",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/umatilla/projects/285608": {
     "analysis_type": "Environmental Assessment",
@@ -5084,7 +5144,7 @@
     "forest_code": "fremont-umatilla",
     "forest_name": "Fremont-Winema & Umatilla NFs",
     "name": "Mottet Vegetation Management Project",
-    "status": "Pre NEPA"
+    "status": "In Progress"
   },
   "https://www.fs.usda.gov/r06/umatilla/projects/300082": {
     "analysis_type": "Environmental Assessment",
@@ -5092,7 +5152,7 @@
     "forest_code": "fremont-umatilla",
     "forest_name": "Fremont-Winema & Umatilla NFs",
     "name": "54 North Fuels Reduction and Huckleberry Restoration Project",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/umatilla/projects/301397": {
     "analysis_type": "Environmental Impact Statement",
@@ -5100,7 +5160,7 @@
     "forest_code": "fremont-umatilla",
     "forest_name": "Fremont-Winema & Umatilla NFs",
     "name": "Blue Mountains Forest Plan Revision",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/umatilla/projects/41350": {
     "analysis_type": "Environmental Impact Statement",
@@ -5200,7 +5260,7 @@
     "forest_code": "wallowa-whitman",
     "forest_name": "Wallowa-Whitman National Forest",
     "name": "Meadow Creek Watershed Restoration",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/wallowa-whitman/projects/304275": {
     "analysis_type": "Categorical Exclusion",
@@ -5208,7 +5268,7 @@
     "forest_code": "wallowa-whitman",
     "forest_name": "Wallowa-Whitman National Forest",
     "name": "Huckleberry Defensible Fuels Profile Zone",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/wallowa-whitman/projects/304298": {
     "analysis_type": "Environmental Assessment",
@@ -5216,7 +5276,7 @@
     "forest_code": "wallowa-whitman",
     "forest_name": "Wallowa-Whitman National Forest",
     "name": "Red Cougar Integrated Vegetation Management",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/wallowa-whitman/projects/358854": {
     "analysis_type": "Categorical Exclusion",
@@ -5224,7 +5284,7 @@
     "forest_code": "wallowa-whitman",
     "forest_name": "Wallowa-Whitman National Forest",
     "name": "Huckleberry to Minam Fuel Breaks",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/wallowa-whitman/projects/359331": {
     "analysis_type": "Categorical Exclusion",
@@ -5232,7 +5292,7 @@
     "forest_code": "wallowa-whitman",
     "forest_name": "Wallowa-Whitman National Forest",
     "name": "Upper Wallowa Valley Fuel Breaks",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/wallowa-whitman/projects/361640": {
     "analysis_type": "Categorical Exclusion",
@@ -5240,7 +5300,7 @@
     "forest_code": "wallowa-whitman",
     "forest_name": "Wallowa-Whitman National Forest",
     "name": "Horse Memaloose Salvage",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/wallowa-whitman/projects/446982": {
     "analysis_type": "Environmental Assessment",
@@ -5248,7 +5308,7 @@
     "forest_code": "wallowa-whitman",
     "forest_name": "Wallowa-Whitman National Forest",
     "name": "Whitman Post-Fire Recovery",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/wallowa-whitman/projects/45945": {
     "analysis_type": "Environmental Impact Statement",
@@ -5376,7 +5436,7 @@
     "forest_code": "willamette",
     "forest_name": "Willamette National Forest",
     "name": "Flat Soda Small Sale",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/willamette/projects/166223": {
     "analysis_type": "Categorical Exclusion",
@@ -5384,7 +5444,7 @@
     "forest_code": "willamette",
     "forest_name": "Willamette National Forest",
     "name": "Little Owl Small Sale",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/willamette/projects/252657": {
     "analysis_type": "Categorical Exclusion",
@@ -5392,7 +5452,7 @@
     "forest_code": "willamette",
     "forest_name": "Willamette National Forest",
     "name": "Rook Thin",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/willamette/projects/297953": {
     "analysis_type": "Environmental Assessment",
@@ -5408,7 +5468,7 @@
     "forest_code": "willamette",
     "forest_name": "Willamette National Forest",
     "name": "Sunny Thin",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/willamette/projects/298772": {
     "analysis_type": "Categorical Exclusion",
@@ -5416,7 +5476,7 @@
     "forest_code": "willamette",
     "forest_name": "Willamette National Forest",
     "name": "2022 ODOT rock stockpile",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/willamette/projects/298776": {
     "analysis_type": "Categorical Exclusion",
@@ -5424,7 +5484,7 @@
     "forest_code": "willamette",
     "forest_name": "Willamette National Forest",
     "name": "CF Thin",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/willamette/projects/298777": {
     "analysis_type": "Categorical Exclusion",
@@ -5432,7 +5492,7 @@
     "forest_code": "willamette",
     "forest_name": "Willamette National Forest",
     "name": "Fish Lake Fire Resilience",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/willamette/projects/298778": {
     "analysis_type": "Categorical Exclusion",
@@ -5440,7 +5500,7 @@
     "forest_code": "willamette",
     "forest_name": "Willamette National Forest",
     "name": "Roadside Hazardous Fuels Reduction",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/willamette/projects/298779": {
     "analysis_type": "Categorical Exclusion",
@@ -5448,7 +5508,7 @@
     "forest_code": "willamette",
     "forest_name": "Willamette National Forest",
     "name": "Strube Flats Fire Camp",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/willamette/projects/301396": {
     "analysis_type": "Environmental Assessment",
@@ -5456,7 +5516,7 @@
     "forest_code": "willamette",
     "forest_name": "Willamette National Forest",
     "name": "Fall Creek",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/willamette/projects/301398": {
     "analysis_type": "Environmental Assessment",
@@ -5464,7 +5524,7 @@
     "forest_code": "willamette",
     "forest_name": "Willamette National Forest",
     "name": "Station Butte",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/willamette/projects/301814": {
     "analysis_type": "Environmental Assessment",
@@ -5472,7 +5532,7 @@
     "forest_code": "willamette",
     "forest_name": "Willamette National Forest",
     "name": "Cala-Wiley",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/willamette/projects/301815": {
     "analysis_type": "Environmental Assessment",
@@ -5480,7 +5540,7 @@
     "forest_code": "willamette",
     "forest_name": "Willamette National Forest",
     "name": "Dead Mountain",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/willamette/projects/301816": {
     "analysis_type": "Environmental Assessment",
@@ -5488,7 +5548,7 @@
     "forest_code": "willamette",
     "forest_name": "Willamette National Forest",
     "name": "Ivy Cliff",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/willamette/projects/301817": {
     "analysis_type": "Environmental Assessment",
@@ -5496,7 +5556,7 @@
     "forest_code": "willamette",
     "forest_name": "Willamette National Forest",
     "name": "Lava Parks",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/willamette/projects/41718": {
     "analysis_type": "Decision Memo",
@@ -5512,7 +5572,7 @@
     "forest_code": "willamette",
     "forest_name": "Willamette National Forest",
     "name": "Willamette Pass Resort Lifts C & E Pods",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/willamette/projects/46393": {
     "analysis_type": "Decision Memo",
@@ -5766,6 +5826,14 @@
     "name": "R10 CNF GRD TOBI Extension Project",
     "status": ""
   },
+  "https://www.fs.usda.gov/r10/chugach/projects/289005": {
+    "analysis_type": "Categorical Exclusion",
+    "first_seen": "2026-12-22",
+    "forest_code": "chugach",
+    "forest_name": "Chugach National Forest",
+    "name": "R10 CNF CRD 2026 ADFG Miles Lake Sonar",
+    "status": "Unknown"
+  },
   "https://www.fs.usda.gov/r10/chugach/projects/46987": {
     "analysis_type": "Decision Memo",
     "first_seen": "2026-05-28",
@@ -5892,7 +5960,7 @@
     "forest_code": "tongass",
     "forest_name": "Tongass National Forest",
     "name": "Tongass - Chichagof Small Sales - HRD",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r10/tongass/projects/164223": {
     "analysis_type": "Categorical Exclusion",
@@ -5932,7 +6000,7 @@
     "forest_code": "tongass",
     "forest_name": "Tongass National Forest",
     "name": "Tongass - Lemon Lake Landslide Road Realignment - KMRD",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r10/tongass/projects/209835": {
     "analysis_type": "Categorical Exclusion",
@@ -5948,7 +6016,7 @@
     "forest_code": "tongass",
     "forest_name": "Tongass National Forest",
     "name": "Tongass - Indian River Trail Bridges Replacement - SRD",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r10/tongass/projects/237297": {
     "analysis_type": "Categorical Exclusion",
@@ -5956,7 +6024,7 @@
     "forest_code": "tongass",
     "forest_name": "Tongass National Forest",
     "name": "R10 TNF HRD 2026 Hoonah Indian Association Hoktaheen Creek Weir Project",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r10/tongass/projects/243671": {
     "first_seen": "2026-05-28",
@@ -5972,7 +6040,7 @@
     "forest_code": "tongass",
     "forest_name": "Tongass National Forest",
     "name": "Tongass - Gilbert Point Camera Installation - YakutatRD",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r10/tongass/projects/253188": {
     "analysis_type": "Categorical Exclusion",
@@ -6004,7 +6072,7 @@
     "forest_code": "tongass",
     "forest_name": "Tongass National Forest",
     "name": "Tongass - Lunch Creek Trail - KMRD",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r10/tongass/projects/301827": {
     "analysis_type": "Environmental Impact Statement",
@@ -6012,7 +6080,7 @@
     "forest_code": "tongass",
     "forest_name": "Tongass National Forest",
     "name": "Tongass - Twin Mountain II Timber Sale - TBRD",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r10/tongass/projects/302697": {
     "analysis_type": "Categorical Exclusion",
@@ -6020,7 +6088,7 @@
     "forest_code": "tongass",
     "forest_name": "Tongass National Forest",
     "name": "Tongass -  Millrock Exploration Corp - Apex El Nido Project - HRD",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r10/tongass/projects/303897": {
     "analysis_type": "Environmental Impact Statement",
@@ -6028,7 +6096,7 @@
     "forest_code": "tongass",
     "forest_name": "Tongass National Forest",
     "name": "Tongass National Forest Land Management Plan Revision",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r10/tongass/projects/303899": {
     "analysis_type": "Environmental Impact Statement",
@@ -6044,7 +6112,7 @@
     "forest_code": "tongass",
     "forest_name": "Tongass National Forest",
     "name": "Tongass - Deer Lake Coho Rearing Facility Permit Re-Issuance (for NSRAA on SRD)",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r10/tongass/projects/305293": {
     "analysis_type": "Categorical Exclusion",
@@ -6052,7 +6120,7 @@
     "forest_code": "tongass",
     "forest_name": "Tongass National Forest",
     "name": "Tongass - Hidden Falls Fish Hatchery Alaska Department of Fish and Game - SRD",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r10/tongass/projects/311939": {
     "analysis_type": "Categorical Exclusion",
@@ -6068,7 +6136,7 @@
     "forest_code": "tongass",
     "forest_name": "Tongass National Forest",
     "name": "Tongass - El Capitan North State Access - TBRD",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r10/tongass/projects/353945": {
     "analysis_type": "Categorical Exclusion",
@@ -6076,7 +6144,7 @@
     "forest_code": "tongass",
     "forest_name": "Tongass National Forest",
     "name": "Tongass - East Island Outhouse Replacement - PRD",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r10/tongass/projects/53780": {
     "analysis_type": "Environmental Impact Statement",
