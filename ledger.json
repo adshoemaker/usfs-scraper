@@ -584,7 +584,7 @@
     "status": ""
   },
   "https://www.fs.usda.gov/r04/payette/projects/156223": {
-    "analysis_type": "",
+    "analysis_type": "Categorical Exclusion",
     "first_seen": "2026-12-21",
     "forest_code": "boise-payette",
     "forest_name": "Boise & Payette National Forests",
@@ -1069,7 +1069,7 @@
     "forest_code": "sawtooth",
     "forest_name": "Sawtooth National Forest",
     "name": "Upper Big Wood Vegetation Management",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r04/sawtooth/projects/173024": {
     "analysis_type": "Categorical Exclusion",
@@ -1085,7 +1085,7 @@
     "forest_code": "sawtooth",
     "forest_name": "Sawtooth National Forest",
     "name": "Westside Vegetation Management Project",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r04/sawtooth/projects/225350": {
     "analysis_type": "Categorical Exclusion",
@@ -1093,7 +1093,7 @@
     "forest_code": "sawtooth",
     "forest_name": "Sawtooth National Forest",
     "name": "Midvale Stanley Fiber Project",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r04/sawtooth/projects/274340": {
     "analysis_type": "Categorical Exclusion",
@@ -1101,7 +1101,7 @@
     "forest_code": "sawtooth",
     "forest_name": "Sawtooth National Forest",
     "name": "Camp Perkins Master Development Plan Implementation",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r04/sawtooth/projects/285603": {
     "analysis_type": "Environmental Impact Statement",
@@ -1109,7 +1109,7 @@
     "forest_code": "sawtooth",
     "forest_name": "Sawtooth National Forest",
     "name": "Black Pine Gold Project EIS",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r04/sawtooth/projects/286039": {
     "analysis_type": "Categorical Exclusion",
@@ -1117,7 +1117,7 @@
     "forest_code": "sawtooth",
     "forest_name": "Sawtooth National Forest",
     "name": "Elk Meadows Trail Relocation and Meadow Restoration Project",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r04/sawtooth/projects/287048": {
     "analysis_type": "Categorical Exclusion",
@@ -1149,7 +1149,7 @@
     "forest_code": "sawtooth",
     "forest_name": "Sawtooth National Forest",
     "name": "Carbon Hill & City of Ketchum Special Use Permits",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r04/sawtooth/projects/350770": {
     "analysis_type": "Environmental Assessment",
@@ -1157,7 +1157,7 @@
     "forest_code": "sawtooth",
     "forest_name": "Sawtooth National Forest",
     "name": "Wapiti Post-Fire Recovery Project",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r04/sawtooth/projects/386315": {
     "analysis_type": "Categorical Exclusion",
@@ -1165,7 +1165,7 @@
     "forest_code": "sawtooth",
     "forest_name": "Sawtooth National Forest",
     "name": "Sawtooth Lodge Master Development Plan",
-    "status": "Pre NEPA"
+    "status": "In Progress"
   },
   "https://www.fs.usda.gov/r04/sawtooth/projects/59503": {
     "analysis_type": "Environmental Assessment",
@@ -2909,7 +2909,7 @@
     "forest_code": "stanislaus",
     "forest_name": "Stanislaus National Forest",
     "name": "Pinecrest and Meadowview Campground Improvements",
-    "status": "Unknown"
+    "status": "Finding/Decision Complete"
   },
   "https://www.fs.usda.gov/r05/stanislaus/projects/307844": {
     "analysis_type": "Categorical Exclusion",
@@ -3369,7 +3369,7 @@
     "forest_code": "colville",
     "forest_name": "Colville National Forest",
     "name": "Meadow Maintenance",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/colville/projects/309791": {
     "analysis_type": "Environmental Assessment",
@@ -3393,7 +3393,7 @@
     "forest_code": "colville",
     "forest_name": "Colville National Forest",
     "name": "Harvey Creek Subwatershed Restoration",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/colville/projects/309799": {
     "analysis_type": "Categorical Exclusion",
@@ -3409,7 +3409,7 @@
     "forest_code": "colville",
     "forest_name": "Colville National Forest",
     "name": "Upper West Branch LeClerc Creek fish Management Structure",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/colville/projects/309803": {
     "first_seen": "2026-05-28",
@@ -3421,7 +3421,7 @@
     "forest_code": "colville",
     "forest_name": "Colville National Forest",
     "name": "Sinlahekin Post-Fire Recovery",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/colville/projects/41517": {
     "first_seen": "2026-05-28",
@@ -3433,7 +3433,7 @@
     "forest_code": "colville",
     "forest_name": "Colville National Forest",
     "name": "49 Degrees North Expansion",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/colville/projects/58832": {
     "analysis_type": "Decision Memo",
@@ -3937,7 +3937,7 @@
     "forest_code": "giffordpinchot",
     "forest_name": "Gifford Pinchot National Forest",
     "name": "Little White Salmon Forest Resiliency and Fire Risk Mitigation Project",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/giffordpinchot/projects/303892": {
     "analysis_type": "Categorical Exclusion",
@@ -3945,7 +3945,7 @@
     "forest_code": "giffordpinchot",
     "forest_name": "Gifford Pinchot National Forest",
     "name": "Mount Adams South Climb / Cold Springs Trailhead Improvements",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/giffordpinchot/projects/304297": {
     "analysis_type": "Environmental Assessment",
@@ -3961,7 +3961,7 @@
     "forest_code": "giffordpinchot",
     "forest_name": "Gifford Pinchot National Forest",
     "name": "Spirit Lake Outflow Safety Improvement Project",
-    "status": "Pre NEPA"
+    "status": "Analysis Complete"
   },
   "https://www.fs.usda.gov/r06/giffordpinchot/projects/305823": {
     "analysis_type": "Environmental Assessment",
@@ -3977,7 +3977,7 @@
     "forest_code": "giffordpinchot",
     "forest_name": "Gifford Pinchot National Forest",
     "name": "Pine Tree Spring Off-Stream Livestock Watering Infrastructure",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/giffordpinchot/projects/370723": {
     "analysis_type": "Categorical Exclusion",
@@ -3985,7 +3985,7 @@
     "forest_code": "giffordpinchot",
     "forest_name": "Gifford Pinchot National Forest",
     "name": "Upper Trout Creek Restoration Project",
-    "status": "Pre NEPA"
+    "status": "Finding/Decision Complete"
   },
   "https://www.fs.usda.gov/r06/giffordpinchot/projects/397634": {
     "analysis_type": "Categorical Exclusion",
@@ -3993,7 +3993,7 @@
     "forest_code": "giffordpinchot",
     "forest_name": "Gifford Pinchot National Forest",
     "name": "Williams Mine Fire Reforestation",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/giffordpinchot/projects/65234": {
     "analysis_type": "Decision Memo",
@@ -4936,7 +4936,7 @@
     "forest_code": "rogue-siskiyou",
     "forest_name": "Rogue River-Siskiyou National Forest",
     "name": "Snowy Butte Landscape Restoration Project",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/rogue-siskiyou/projects/305804": {
     "analysis_type": "Categorical Exclusion",
@@ -4944,7 +4944,7 @@
     "forest_code": "rogue-siskiyou",
     "forest_name": "Rogue River-Siskiyou National Forest",
     "name": "North Fork Diamond Bridge Replacement",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/rogue-siskiyou/projects/305837": {
     "analysis_type": "Environmental Assessment",
@@ -4952,7 +4952,7 @@
     "forest_code": "rogue-siskiyou",
     "forest_name": "Rogue River-Siskiyou National Forest",
     "name": "Yellowjacket",
-    "status": "Pre NEPA"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/rogue-siskiyou/projects/306246": {
     "analysis_type": "Categorical Exclusion",
@@ -4968,7 +4968,7 @@
     "forest_code": "rogue-siskiyou",
     "forest_name": "Rogue River-Siskiyou National Forest",
     "name": "Minerals Research Partners Bulk Sampling",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/rogue-siskiyou/projects/420105": {
     "analysis_type": "Categorical Exclusion",
@@ -4976,7 +4976,7 @@
     "forest_code": "rogue-siskiyou",
     "forest_name": "Rogue River-Siskiyou National Forest",
     "name": "Anunnaki Mining Claim Bulk Sampling",
-    "status": "Finding/Decision Complete"
+    "status": "Unknown"
   },
   "https://www.fs.usda.gov/r06/rogue-siskiyou/projects/53521": {
     "first_seen": "2026-05-28",
