@@ -2813,7 +2813,7 @@
     "forest_code": "sixrivers-mendocino",
     "forest_name": "Six Rivers & Mendocino NFs",
     "name": "Bucktail Vegetation Management Project",
-    "status": "Unknown"
+    "status": "In Progress"
   },
   "https://www.fs.usda.gov/r05/sixrivers/projects/305817": {
     "analysis_type": "Environmental Assessment",
@@ -2838,6 +2838,22 @@
     "forest_name": "Six Rivers & Mendocino NFs",
     "name": "Ikxariyátuuyship Integrated Fire Management Project",
     "status": "Unknown"
+  },
+  "https://www.fs.usda.gov/r05/sixrivers/projects/358855": {
+    "analysis_type": "Categorical Exclusion",
+    "first_seen": "2026-12-29",
+    "forest_code": "sixrivers-mendocino",
+    "forest_name": "Six Rivers & Mendocino NFs",
+    "name": "East Fork Campground Deferred Maintenance",
+    "status": "In Progress"
+  },
+  "https://www.fs.usda.gov/r05/sixrivers/projects/360254": {
+    "analysis_type": "Categorical Exclusion",
+    "first_seen": "2026-12-29",
+    "forest_code": "sixrivers-mendocino",
+    "forest_name": "Six Rivers & Mendocino NFs",
+    "name": "Shelly Creek Bridge Replacement Project",
+    "status": "In Progress"
   },
   "https://www.fs.usda.gov/r05/sixrivers/projects/36243": {
     "analysis_type": "Decision Memo",
@@ -3773,7 +3789,7 @@
     "forest_code": "fremont-umatilla",
     "forest_name": "Fremont-Winema & Umatilla NFs",
     "name": "Lake of the Woods Fuel Break",
-    "status": "Unknown"
+    "status": "Finding/Decision Complete"
   },
   "https://www.fs.usda.gov/r06/fremont-winema/projects/382588": {
     "analysis_type": "Categorical Exclusion",
