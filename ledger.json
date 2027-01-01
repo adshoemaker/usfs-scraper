@@ -37,7 +37,7 @@
     "forest_code": "nezperce-ipnf",
     "forest_name": "Nez Perce-CW & Idaho Panhandle",
     "name": "Chloride Gold",
-    "status": "Unknown"
+    "status": "Analysis Complete"
   },
   "https://www.fs.usda.gov/r01/idahopanhandle/projects/306272": {
     "analysis_type": "Environmental Assessment",
@@ -53,7 +53,7 @@
     "forest_code": "nezperce-ipnf",
     "forest_name": "Nez Perce-CW & Idaho Panhandle",
     "name": "Highway 57 Fuel Break",
-    "status": "Pre-NEPA"
+    "status": "In Progress"
   },
   "https://www.fs.usda.gov/r01/idahopanhandle/projects/466973": {
     "analysis_type": "Categorical Exclusion",
@@ -2515,6 +2515,14 @@
     "name": "Lakehead and Platina Transfer Stations Permit Reauthorization",
     "status": "Completed"
   },
+  "https://www.fs.usda.gov/r05/shasta-trinity/projects/475874": {
+    "analysis_type": "Environmental Impact Statement",
+    "first_seen": "2027-01-01",
+    "forest_code": "shasta-trinity",
+    "forest_name": "Shasta-Trinity National Forest",
+    "name": "Wildfire Risk Reduction, Reliability, and Asset Protection",
+    "status": "Pre-NEPA"
+  },
   "https://www.fs.usda.gov/r05/shasta-trinity/projects/53643": {
     "analysis_type": "Environmental Assessment",
     "first_seen": "2026-05-28",
@@ -4792,6 +4800,14 @@
     "forest_code": "okanogan-wenatchee",
     "forest_name": "Okanogan-Wenatchee National Forest",
     "name": "Wolf Creek Wood Enhancement",
+    "status": "Pre-NEPA"
+  },
+  "https://www.fs.usda.gov/r06/okanogan-wenatchee/projects/475872": {
+    "analysis_type": "Environmental Assessment",
+    "first_seen": "2026-12-31",
+    "forest_code": "okanogan-wenatchee",
+    "forest_name": "Okanogan-Wenatchee National Forest",
+    "name": "Upper Wenatchee Valley Sustainable Trails",
     "status": "Pre-NEPA"
   },
   "https://www.fs.usda.gov/r06/okanogan-wenatchee/projects/54502": {
